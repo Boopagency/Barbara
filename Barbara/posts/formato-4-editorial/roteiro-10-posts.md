@@ -239,8 +239,8 @@ Atendimento sem medo, com o detalhe que o tutor reconhece.
 - É o slide 9 do canvas, que vira parte deste post.
 
 **S4 · L3 prancheta**
-- Título: Consulta em casa
-- Faixa: mais tranquila
+- Título: Pra consulta
+- Faixa: em casa
 - Setas:
   - Deixe ele num cômodo calmo, com a porta fechada
   - Tenha o petisco favorito por perto
