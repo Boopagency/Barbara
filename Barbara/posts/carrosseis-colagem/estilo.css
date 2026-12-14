@@ -1,0 +1,68 @@
+/* ===== ESTILO COLAGEM · segunda família de carrossel (alterna com o estilo Figma no feed) · components/EstiloColagem/README.md ===== */
+/* Usa a moldura do estilo Figma (.s, .bf-logo, .by, .handle). Fontes: Playfair Display itálica (títulos e palavras de fundo), Manrope (texto e caixa-alta) e Pinyon Script (só a palavra da capa). */
+.c-vinho{background:#3D101E;color:#F7F0E4}
+.c-ameixa{background:#653A47;color:#F7F0E4}
+.c-salvia{background:#A0AD90;color:#3B1E28}
+.c-creme{background:#F4EFE6;color:#653A47}
+.c-salvia .bf-logo,.c-salvia .by,.c-salvia .handle{color:#3B1E28}
+.c-creme .bf-logo,.c-creme .by,.c-creme .handle{color:#653A47}
+.c-vinho .bf-logo,.c-vinho .by,.c-vinho .handle,.c-ameixa .bf-logo,.c-ameixa .by,.c-ameixa .handle{color:#F7F0E4}
+
+/* grão de papel por cima de tudo (menos a moldura) */
+.grao::after{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;opacity:var(--grao,1);mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.95' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/260px 260px}
+
+/* palavras repetidas à mão no fundo */
+.c-palavras{position:absolute;z-index:0;inset:-60px -120px;margin:0;display:flex;flex-direction:column;justify-content:center;font:italic 500 230px/.92 'Playfair Display',Georgia,serif;letter-spacing:-.02em;white-space:nowrap;opacity:var(--op,.1);transform:rotate(var(--giro,-4deg));pointer-events:none}
+
+/* texto */
+.c-chamada{position:absolute;z-index:3;left:80px;right:80px;margin:0;font:400 70px/1.04 Manrope,sans-serif;text-transform:uppercase;letter-spacing:-.02em}
+.c-chamada b{font-weight:800}
+.c-titulo{position:absolute;z-index:3;left:80px;right:80px;margin:0;font:italic 500 104px/1.02 'Playfair Display',Georgia,serif;letter-spacing:-.015em}
+.c-corpo{position:absolute;z-index:3;left:80px;right:80px;margin:0;font:400 50px/1.26 Manrope,sans-serif;letter-spacing:-.02em}
+.c-corpo b,.c-titulo b{font-weight:800}
+.c-mao{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:500;letter-spacing:-.015em;text-transform:none}
+.c-mao-cor{color:#D9C2C6}
+.c-salvia .c-mao-cor,.c-creme .c-mao-cor{color:#653A47}
+.c-enorme{position:absolute;z-index:3;left:80px;right:80px;margin:0;font:italic 500 330px/.86 'Playfair Display',Georgia,serif;letter-spacing:-.03em}
+
+/* C1 capa: caixa-alta enorme + uma palavra à mão + brilhos */
+.c-capa{position:absolute;z-index:3;left:80px;right:80px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.c-capa-pre{margin:0 0 30px;max-width:840px;font:500 44px/1.25 Manrope,sans-serif;color:#F7F0E4;text-shadow:0 2px 14px rgba(30,10,16,.75)}
+.c-grito{margin:0;font:800 148px/.9 Manrope,sans-serif;letter-spacing:-.055em;text-transform:uppercase;color:#F7F0E4;text-shadow:0 5px 0 #3B1E28,0 12px 34px rgba(30,10,16,.55)}
+.c-script{margin:-6px 0 0;display:flex;align-items:center;gap:26px;font:400 230px/1 'Pinyon Script',cursive;color:#D9C2C6;text-shadow:0 5px 0 #3B1E28,0 12px 34px rgba(30,10,16,.5)}
+.c-brilho{flex:none;width:64px;height:64px;background:#F7F0E4;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);filter:drop-shadow(0 3px 0 #3B1E28)}
+.c-brilho--p{width:38px;height:38px;margin:-50px -14px 0}
+
+/* vaga de foto (até a foto chegar) */
+.c-vaga{position:absolute;z-index:0;display:flex;align-items:flex-end;justify-content:center;box-sizing:border-box;padding:60px 90px;background:#4E2A36;outline:3px dashed rgba(247,240,228,.4);outline-offset:-40px;color:#F7F0E4;font:500 40px/1.3 Manrope,sans-serif;text-align:center;letter-spacing:-.01em}
+.c-vaga--clara{background:#E9DECD;outline-color:rgba(101,58,71,.4);color:#653A47;align-items:center;outline-offset:-26px;padding:50px}
+.c-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* nota com fita (bilhete colado) */
+.c-nota{position:absolute;z-index:3;box-sizing:border-box;background:#F7F0E4;color:#3B1E28;padding:76px 66px 66px;box-shadow:0 18px 38px rgba(30,10,16,.3);font:400 52px/1.26 Manrope,sans-serif;letter-spacing:-.02em;text-align:center;transform:rotate(var(--g,-1.2deg))}
+.c-nota b{font-weight:800}
+.c-nota--tracejada{outline:4px dashed #653A47;outline-offset:-24px}
+.c-fita{position:absolute;left:50%;top:-30px;width:230px;height:66px;margin-left:-115px;background:rgba(217,194,198,.88);transform:rotate(-4deg);clip-path:polygon(2% 8%,0 30%,3% 52%,0 74%,2% 96%,98% 92%,100% 70%,97% 48%,100% 26%,98% 4%)}
+.c-salvia .c-fita,.c-fita--salvia{background:rgba(160,173,144,.9)}
+
+/* selo serrilhado */
+.c-selo-sombra{position:absolute;z-index:2;filter:drop-shadow(0 18px 30px rgba(30,10,16,.32));transform:rotate(var(--g,0deg))}
+.c-selo{--r:16px;position:relative;box-sizing:border-box;padding:calc(3.4*var(--r));background:#F7F0E4;color:#653A47;
+ -webkit-mask:radial-gradient(var(--r),#0000 98%,#000) round calc(-1.5*var(--r)) calc(-1.5*var(--r))/calc(3*var(--r)) calc(3*var(--r)),linear-gradient(#000 0 0) no-repeat 50%/calc(100% - 3*var(--r)) calc(100% - 3*var(--r));
+ mask:radial-gradient(var(--r),#0000 98%,#000) round calc(-1.5*var(--r)) calc(-1.5*var(--r))/calc(3*var(--r)) calc(3*var(--r)),linear-gradient(#000 0 0) no-repeat 50%/calc(100% - 3*var(--r)) calc(100% - 3*var(--r))}
+.c-selo p{margin:0;font:italic 500 70px/1.1 'Playfair Display',Georgia,serif;text-align:center;letter-spacing:-.015em}
+.c-selo-foto{position:relative;width:100%;height:100%;overflow:hidden}
+
+/* tiras de papel coladas, uma por linha */
+.c-tiras{position:absolute;z-index:3;left:80px;right:80px;display:flex;flex-direction:column;align-items:center;gap:18px}
+.c-tira{display:inline-block;background:#F7F0E4;color:#3B1E28;padding:16px 34px 20px;font:700 var(--tira,62px)/1.05 Manrope,sans-serif;letter-spacing:-.03em;white-space:nowrap;box-shadow:0 10px 22px rgba(30,10,16,.22);transform:rotate(var(--g,-1.5deg))}
+.c-tira--ameixa{background:#653A47;color:#F7F0E4}
+
+/* estrela adesivo */
+.c-estrela{position:absolute;z-index:4;width:var(--t,170px);height:var(--t,170px);filter:drop-shadow(5px 0 0 #F7F0E4) drop-shadow(-5px 0 0 #F7F0E4) drop-shadow(0 5px 0 #F7F0E4) drop-shadow(0 -5px 0 #F7F0E4) drop-shadow(0 10px 16px rgba(30,10,16,.3));transform:rotate(var(--g,12deg))}
+.c-estrela::before{content:"";position:absolute;inset:0;background:var(--cor,#653A47);clip-path:polygon(50.0% 0.0%,55.7% 28.7%,75.0% 6.7%,65.6% 34.4%,93.3% 25.0%,71.3% 44.3%,100.0% 50.0%,71.3% 55.7%,93.3% 75.0%,65.6% 65.6%,75.0% 93.3%,55.7% 71.3%,50.0% 100.0%,44.3% 71.3%,25.0% 93.3%,34.4% 65.6%,6.7% 75.0%,28.7% 55.7%,0.0% 50.0%,28.7% 44.3%,6.7% 25.0%,34.4% 34.4%,25.0% 6.7%,44.3% 28.7%)}
+
+/* recorte em meio-tom com contorno de adesivo (PNG sem fundo; passe a mesma imagem em --img) */
+.c-recorte{position:absolute;z-index:2;filter:drop-shadow(7px 0 0 #F7F0E4) drop-shadow(-7px 0 0 #F7F0E4) drop-shadow(0 7px 0 #F7F0E4) drop-shadow(0 -7px 0 #F7F0E4) drop-shadow(0 16px 24px rgba(30,10,16,.35))}
+.c-recorte img{display:block;width:100%;filter:grayscale(1) sepia(.6) hue-rotate(-28deg) saturate(1.5) contrast(1.3) brightness(.95)}
+.c-recorte::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,transparent 1.6px,rgba(247,240,228,.55) 2.4px) 0 0/9px 9px;-webkit-mask:var(--img) center/100% 100% no-repeat;mask:var(--img) center/100% 100% no-repeat}
