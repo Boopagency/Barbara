@@ -183,7 +183,7 @@ Copie o modelo, troque só o texto e o `src` da foto. Não invente classe nova.
       <span>uma vez por ano</span>
       <span>mesmo com ele ótimo.</span>
     </h2>
-    <p class="bf-texto">Os gatos <b>escondem dor</b> muito <u>bem</u>, e o exame de sangue mostra o rim mudando antes de qualquer sinal.<br><u>Idoso vai mais vezes.</u></p>
+    <p class="bf-texto">Os gatos <b>escondem dor</b> muito <u>bem</u>, e os exames mostram o rim mudando antes de qualquer sinal.<br><u>Idoso vai mais vezes.</u></p>
   </div>
 </section>
 ```
