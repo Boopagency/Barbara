@@ -56,11 +56,12 @@ O texto tem que soar como a Barbara falando no consultório. Corte sem dó:
 - Margem lateral `margem` (80 px). Texto corrido fica dentro de x 80 a 1000. Manchete e personagem podem ocupar o slide inteiro.
 - Uma ideia por slide. Corpo mínimo `texto-menor` (40 px).
 
-### Composição: um padrão por carrossel, variedade entre os posts
+### Composição: estilo Figma, com variação a cada carrossel
 
-- **Dentro do carrossel, um padrão só.** Escolha um fundo (ou uma cor de fundo e uma de destaque) e uma diagramação, e repita nos slides todos: o texto no mesmo lugar, a numeração no mesmo estilo, a foto sempre na mesma moldura. Quem passa os slides tem que sentir que é a mesma peça.
-- **Entre os posts, varie.** O carrossel seguinte usa outro fundo, outra diagramação e outra estética (adesivo, editorial, foto com tarja). Dois posts seguidos no feed nunca têm a mesma cara.
-- A capa pode ser mais forte que o resto (tipo gigante, recorte, adesivos), mas usa as mesmas cores e a mesma moldura dos slides de dentro.
+- **Padrão de todo carrossel novo: o estilo Figma.** Os 8 tipos de slide (F1 a F8), as classes e a ficha de variação estão em `design-system/components/EstiloFigma/README.md`; o CSS está em `design-system/components/bundle.css`.
+- **Dentro do carrossel, os tipos se misturam** (foto, creme com patas, vinho, xadrez, azulejo, foto escura), sempre com a mesma moldura e as mesmas fontes.
+- **Entre os carrosséis, preencha a ficha de variação** e mude pelo menos 4 dos 8 itens (capa, sequência, número de imagens, fundos, tamanhos de texto, opacidade, posição, encerramento). Registre no histórico do README do EstiloFigma.
+- As estéticas editorial e de adesivo abaixo só entram quando pedirem.
 - **Contraste de tamanho:** manchete grande (`bf-manchete`, 88 a 136 px) ao lado de texto pequeno (40 a 50 px). O salto de tamanho cria a hierarquia, não a cor.
 - **Texto justificado** (`bf-a-just`) só em coluna estreita (`bf-col-40` ou `bf-col-50`), ao lado de uma imagem.
 - **Sublinhado** (`bf-sub`) na expressão-chave da manchete, uma por slide.
@@ -140,7 +141,7 @@ Post estático: uma manchete, uma explicação curta, um personagem. Funciona so
 
 - [ ] 1080 × 1350; moldura no mesmo lugar em todos.
 - [ ] Só as cores e as duas fontes do sistema.
-- [ ] Carrossel com um padrão só do começo ao fim; post diferente do anterior no feed.
+- [ ] Carrossel no estilo Figma, com a ficha de variação preenchida, pelo menos 4 itens diferentes do anterior e registrada no histórico.
 - [ ] Texto lido em voz alta soa como a Barbara; nada da lista "sem cara de IA".
 - [ ] Você ou tu, um só, conjugado certo.
 - [ ] Informação de saúde conferida pela Barbara; nada de dose ou promessa.

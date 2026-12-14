@@ -38,17 +38,28 @@ O texto tem que soar como a Barbara falando no consultório. Corte sem dó:
 - Margem lateral `margem` (80 px). Texto corrido fica dentro de x 80 a 1000. Manchete e personagem podem ocupar o slide inteiro.
 - Uma ideia por slide. Corpo mínimo `texto-menor` (40 px).
 
-## Composição: um padrão por carrossel, variedade entre os posts
+## Composição: estilo Figma, com variação a cada carrossel
 
-- **Dentro do carrossel, um padrão só.** Escolha um fundo (ou uma cor de fundo e uma de destaque) e uma diagramação, e repita nos slides todos: o texto no mesmo lugar, a numeração no mesmo estilo, a foto sempre na mesma moldura. Quem passa os slides tem que sentir que é a mesma peça.
-- **Entre os posts, varie.** O carrossel seguinte usa outro fundo, outra diagramação e outra estética (adesivo, editorial, foto com tarja). Dois posts seguidos no feed nunca têm a mesma cara.
-- A capa pode ser mais forte que o resto (tipo gigante, recorte, adesivos), mas usa as mesmas cores e a mesma moldura dos slides de dentro.
-- **Contraste de tamanho:** manchete grande (`bf-manchete`, 88 a 136 px) ao lado de texto pequeno (40 a 50 px). O salto de tamanho cria a hierarquia, não a cor.
-- **Texto justificado** (`bf-a-just`) só em coluna estreita (`bf-col-40` ou `bf-col-50`), ao lado de uma imagem.
-- **Sublinhado** (`bf-sub`) na expressão-chave da manchete, uma por slide.
-- **Personagem recortado** (`bf-personagem`, PNG sem fundo): pode sangrar pela borda e ficar na frente da manchete ou do tipo gigante, sem cobrir a palavra-chave nem a moldura.
-- **Patas:** tamanho, giro e opacidade podem mudar de post pra post; dentro do carrossel, mantenha o mesmo uso.
-- O que nunca muda: cores, fontes, moldura (símbolo, assinatura, arroba) e margem do texto corrido.
+- **Todo carrossel novo segue o estilo Figma** (`components/EstiloFigma/README.md`). Ele tem oito tipos de slide: capa com foto e palavra gigante, creme com patas, foto com tarja, vinho com título grande, xadrez com cartaz, azulejo com card e bilhete, foto escura com quadro e encerramento só com texto.
+- **Dentro do carrossel, os tipos se misturam.** O que dá unidade é a moldura fixa, as cores e as duas fontes. O mesmo tipo não aparece em dois slides seguidos.
+- **Entre os carrosséis, a ficha de variação manda.** Antes de montar, preencha a ficha do EstiloFigma. Ela cobre:
+  - capa;
+  - sequência;
+  - número de imagens;
+  - fundos;
+  - tamanho dos textos;
+  - opacidade;
+  - posição;
+  - encerramento.
+- Mude pelo menos 4 desses itens em relação ao carrossel anterior e registre a ficha no histórico. Assim nenhum post sai com a mesma cara do outro.
+- **Contraste de tamanho:** cada carrossel tem um slide "grito" (título grande) e um "sussurro" (texto pequeno). O salto de tamanho cria a hierarquia, não a cor.
+- **Sublinhado** na expressão-chave do título, uma por slide.
+- **Personagem recortado** (PNG sem fundo) e polaroid podem sangrar pela borda, sem cobrir a palavra-chave nem a moldura.
+- O que nunca muda: cores, fontes, moldura (símbolo, assinatura, arroba) e o formato 1080 × 1350.
+
+### Outras estéticas (só quando pedirem)
+
+As estéticas editorial e de adesivo abaixo continuam no sistema, para post avulso ou pedido específico. Quando entrarem, valem as regras delas.
 
 ### Estética editorial
 
@@ -83,7 +94,7 @@ O texto tem que soar como a Barbara falando no consultório. Corte sem dó:
 | foto | `bf-slide--foto` | `creme`, sempre com tarja ou `bf-scrim` | Capa e conteúdo. |
 
 - Nunca branco puro, preto puro, degradê colorido ou cor fora da lista. Não existe azul clínico nesta marca.
-- Dentro do carrossel, o fundo se mantém; entre posts seguidos, ele muda.
+- No estilo Figma os fundos alternam dentro do carrossel (foto, creme, vinho, xadrez, azulejo, sálvia), seguindo a ficha de variação.
 - Creme sobre `salvia` tem contraste baixo (2,1:1): só em texto de 50 px ou mais.
 
 ## Tipografia
@@ -122,7 +133,7 @@ Post estático: uma manchete, uma explicação curta, um personagem. Funciona so
 
 - [ ] 1080 × 1350; moldura no mesmo lugar em todos.
 - [ ] Só as cores e as duas fontes do sistema.
-- [ ] Carrossel com um padrão só do começo ao fim; post diferente do anterior no feed.
+- [ ] Carrossel no estilo Figma, com a ficha de variação preenchida, pelo menos 4 itens diferentes do anterior e registrada no histórico.
 - [ ] Texto lido em voz alta soa como a Barbara; nada da lista "sem cara de IA".
 - [ ] Você ou tu, um só, conjugado certo.
 - [ ] Informação de saúde conferida pela Barbara; nada de dose ou promessa.
@@ -130,6 +141,6 @@ Post estático: uma manchete, uma explicação curta, um personagem. Funciona so
 
 ## Arquivos
 
-- `components/bundle.css` é a folha de estilo dos slides (classes `bf-*`): carregue-a e monte cada slide com os modelos de `components/<Modelo>/README.md`.
+- `components/bundle.css` é a folha de estilo dos slides: as classes `bf-*` dos modelos e, no fim, a seção "ESTILO FIGMA" com as classes do padrão dos carrosséis. Carregue-a e monte cada slide com `components/EstiloFigma/README.md` (carrossel) ou os modelos de `components/<Modelo>/README.md` (avulsos).
 - `assets/Logos`: o símbolo em SVG nas três cores e o logotipo completo em PNG. Dentro dos slides o símbolo já vem embutido em `.bf-logo`.
 - `assets/Fotos`: fotos reais de pacientes e da Barbara, para exemplo. Em carrossel novo, use a foto que a pessoa enviar.
