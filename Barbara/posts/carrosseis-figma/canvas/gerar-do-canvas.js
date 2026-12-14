@@ -4,9 +4,9 @@ const fs=require('fs'),path=require('path');const {chromium}=require('playwright
 const dir=__dirname, raiz=path.resolve(dir,'..'), fotos=path.resolve(dir,'../../../design-system/assets/Fotos');
 const blobs=JSON.parse(fs.readFileSync(path.join(dir,'blobs.json'),'utf8'));
 const local=n=>[path.join(fotos,'banco-novo',n),path.join(fotos,n),path.join(raiz,n)].find(fs.existsSync);
-const nomes={'carrossel-toxoplasmose':'01-toxoplasmose','carrossel-um-conselho':'02-um-conselho','carrossel-hora-da-vacina':'03-na-hora-da-vacina','carrossel-prejudiciais':'04-prejudiciais','carrossel-o-que-seu-pet-diz':'05-o-que-seu-pet-diz'};
+const nomes={'carrossel-toxoplasmose':'01-toxoplasmose','carrossel-um-conselho':'02-um-conselho','carrossel-hora-da-vacina':'03-na-hora-da-vacina','carrossel-prejudiciais':'04-prejudiciais','carrossel-o-que-seu-pet-diz':'05-o-que-seu-pet-diz','carrossel-ceia-de-natal':'06-ceia-de-natal'};
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:1400},deviceScaleFactor:1});
-for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.dc.html'))){
+for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.dc.html')&&f.includes(process.argv[2]||''))){
  const id=f.replace('.dc.html','');let h=fs.readFileSync(path.join(dir,f),'utf8');
  h=h.replace(/<script[\s\S]*?<\/script>/g,'').replace(/<\/?(x-dc|helmet)>/g,'')
   .replace('href="ds/barbara/components/bundle.css"','href="'+path.resolve(raiz,'../../design-system/components/bundle.css')+'"')

@@ -91,6 +91,7 @@ Depois de montar, registre a ficha no histórico, com a linha mais nova no topo.
 
 | Carrossel | Capa | Sequência | Imagens | Fundos de texto | Encerramento |
 | --- | --- | --- | --- | --- | --- |
+| Ceia de Natal: um pedacinho pode? | topo, sub antes, gigante 156, sem etiqueta, foto escura | F1 F8 F2 F4 F5 F2 F5 F4 F3 F5 F8 (11, a pedido do roteiro) | 2 | vinho, creme patas, xadrez sálvia, creme liso, azulejo rosé, xadrez ameixa, sálvia liso | F8 sálvia |
 | O que seu pet tenta te dizer | topo, gigante 126, etiqueta sálvia depois, foto escura + texto no pé | F1 F2 F4 F6 F3 F5 F7 F8 (8) | 5 | creme patas, vinho, azulejo sálvia, xadrez sálvia | F8 creme |
 | Se eu pudesse dar só um conselho | pé, sub antes, gigante 150, etiqueta sálvia depois | F1 F2 F3 F4 F3 F7 F8 (7) | 5 | creme patas, vinho | F8 creme |
 | Esses alimentos podem ser prejudiciais | pé, etiqueta sálvia antes, gigante 150 | F1 F2 F4 F3 F5 F6 F3 F8 (8) | 4 | creme patas, vinho, xadrez ameixa, azulejo rosé | F8 creme |
@@ -98,7 +99,7 @@ Depois de montar, registre a ficha no histórico, com a linha mais nova no topo.
 | Toxoplasmose é doença do gato? | pé, etiqueta rosé antes, gigante 138 | F1 F2 F3 F4 F3 F7 F8 (7) | 5 | creme patas, vinho | F8 creme |
 
 **O que o histórico pede pro próximo:**
-- Os cinco fecharam em F8 creme. O próximo fecha em vinho ou sálvia, ou em F7.
+- A ceia fechou em F8 sálvia e teve só 2 imagens. O próximo volta a ter mais imagens (4 a 7) e pode fechar em F7 com a Barbara ou em F8 vinho.
 - Todos usaram creme com patas e vinho. Vale um carrossel sem patas, com creme liso ou sálvia liso.
 - Etiqueta rosé só apareceu uma vez.
 - A capa com foto clara só apareceu uma vez.
