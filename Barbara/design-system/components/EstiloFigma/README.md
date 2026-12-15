@@ -92,12 +92,26 @@ Depois de montar, registre a ficha no histórico, com a linha mais nova no topo.
 Os 8 tipos são ponto de partida, não forma. Um carrossel pode (e deve) fugir deles:
 
 - **Texto fora da esquerda.** Centralizado (`.centro`), justificado (`.justo`, só com coluna larga; em coluna estreita os buracos entre palavras ficam feios), ou uma frase solta no meio do slide (`.frase`).
-- **Mais de uma foto.** Capa com 3 fotos em pé (`.moldura-foto`, levemente giradas), capa em 3 faixas de foto lado a lado, dupla de fotos (`.redondo`), foto em cima e texto embaixo, foto vertical ao lado do texto, foto cheia com polaroids por cima.
+- **Mais de uma foto.** Capa com 3 fotos em pé (`.moldura-foto`, levemente giradas), capa em 3 faixas de foto empilhadas de cima pra baixo (`.faixas`, nunca colunas em pé), dupla de fotos (`.redondo`), foto em cima e texto embaixo, foto vertical ao lado do texto, foto cheia com polaroids por cima.
 - **Número grande** (`.num`) pra passo a passo e pra V3/V4/V5.
 - **Gráfico simples** (`.barra`) quando o conteúdo é proporção, como a troca de ração.
+- **Foto de fundo com vidro.** Foto cheia e o texto num painel borrado por cima (`.vidro` claro ou `.vidro--escuro`). Posicione o painel onde não cobre o rosto do bicho.
+- **Textura, pra não ficar seco.** Cetim cinza por cima dos fundos lisos (`.textura--cetim` no creme e no sálvia, `.textura--escura` no vinho e no ameixa). Xadrez pintado à mão como fundo de cartaz: `textura-xadrez-verde` ou `textura-xadrez-ameixa` (a versão azul original não entra, foge da paleta). Palavra de fundo pode ir borrada (`.fundo-palavra.borrado`).
 - Espaço de foto ainda sem imagem: `.vaga` (rosé), `.vaga--escura` ou `.vaga--salvia`, com a descrição entre colchetes.
 
 Na ficha, anote quais variações livres entraram, pra o próximo usar outras.
+
+## Como fechar o carrossel
+
+O último slide entrega algo que a pessoa salva e volta pra consultar. Pedir pra comentar ou seguir não é o padrão: no máximo um carrossel por leva fecha com convite (de preferência o que puxa atendimento, "me chama no direct").
+
+Formatos que já funcionaram:
+
+- **Resumo em dois cartões**, tipo "Normal" x "Me chama" (pós-vacina).
+- **A lista inteira numa tela**, em etiquetas soltas, com a regra em uma linha embaixo (frutas).
+- **A lista riscada** por cima da foto da capa, borrada (o que faz mal).
+- **Tabela de comparação** com bolinhas cheias e vazias (V3, V4, V5).
+- **Frase registrada da Barbara**, com a foto dela pequena (FeLV). Só frase que ela disse de verdade.
 
 ## Histórico
 
