@@ -87,10 +87,28 @@ Todo carrossel novo começa preenchendo esta ficha. A regra é simples: **mudar 
 
 Depois de montar, registre a ficha no histórico, com a linha mais nova no topo.
 
+## Variações livres
+
+Os 8 tipos são ponto de partida, não forma. Um carrossel pode (e deve) fugir deles:
+
+- **Texto fora da esquerda.** Centralizado (`.centro`), justificado (`.justo`, só com coluna larga; em coluna estreita os buracos entre palavras ficam feios), ou uma frase solta no meio do slide (`.frase`).
+- **Mais de uma foto.** Capa com 3 fotos em pé (`.moldura-foto`, levemente giradas), capa em 3 faixas de foto lado a lado, dupla de fotos (`.redondo`), foto em cima e texto embaixo, foto vertical ao lado do texto, foto cheia com polaroids por cima.
+- **Número grande** (`.num`) pra passo a passo e pra V3/V4/V5.
+- **Gráfico simples** (`.barra`) quando o conteúdo é proporção, como a troca de ração.
+- Espaço de foto ainda sem imagem: `.vaga` (rosé), `.vaga--escura` ou `.vaga--salvia`, com a descrição entre colchetes.
+
+Na ficha, anote quais variações livres entraram, pra o próximo usar outras.
+
 ## Histórico
 
 | Carrossel | Capa | Sequência | Imagens | Fundos de texto | Encerramento |
 | --- | --- | --- | --- | --- | --- |
+| V3, V4 ou V5? | meio a meio, foto em cima, gigante escuro centralizado | capa, 3 números gigantes, F3, F8 (6) | 2 | creme, vinho, sálvia | F8 creme centralizado |
+| FeLV, a leucemia felina | 3 faixas de foto, tudo centralizado | capa, creme centro, F3 tarja topo, frase solta, F5 centro, F6, F4, F8 (8) | 5 | creme, vinho, xadrez sálvia, azulejo rosé, ameixa, sálvia | F8 sálvia |
+| Você sabe ler o rótulo da ração? | pé, gigante 120 antes da etiqueta | capa, 6 passos numerados (esquerda, centro, cartaz, tarja, justificado, cartaz em lista), frase solta, F7 (9) | 3 | creme patas, vinho, xadrez sálvia, xadrez ameixa, ameixa | F7 Barbara |
+| Quem diria? Esses também fazem mal | topo centralizado, foto escura | capa, vinho centro, F3, F2, meio a meio, F5, frase solta, F8 (8) | 3 | vinho, creme patas, sálvia, xadrez sálvia, ameixa | F8 creme |
+| Frutas que seu cão pode comer | foto cheia + 2 polaroids (3 fotos) | capa, frase solta, dupla de fotos, F4, F6, F5, foto vertical ao lado, F3 tarja topo, F8 (9) | 8 | creme, vinho, ameixa, azulejo sálvia, xadrez ameixa | F8 vinho centralizado |
+| Tomou vacina hoje? | trio de fotos em pé no creme, texto centralizado embaixo | capa, creme centro, F3, F5, meio a meio justificado, vinho justificado, F7, F8 (8) | 6 | creme, vinho, xadrez sálvia, ameixa, sálvia | F8 sálvia centralizado |
 | Ceia de Natal: um pedacinho pode? | topo, sub antes, gigante 156, sem etiqueta, foto escura | F1 F8 F2 F4 F5 F2 F5 F4 F3 F5 F8 (11, a pedido do roteiro) | 2 | vinho, creme patas, xadrez sálvia, creme liso, azulejo rosé, xadrez ameixa, sálvia liso | F8 sálvia |
 | O que seu pet tenta te dizer | topo, gigante 126, etiqueta sálvia depois, foto escura + texto no pé | F1 F2 F4 F6 F3 F5 F7 F8 (8) | 5 | creme patas, vinho, azulejo sálvia, xadrez sálvia | F8 creme |
 | Se eu pudesse dar só um conselho | pé, sub antes, gigante 150, etiqueta sálvia depois | F1 F2 F3 F4 F3 F7 F8 (7) | 5 | creme patas, vinho | F8 creme |
@@ -99,7 +117,8 @@ Depois de montar, registre a ficha no histórico, com a linha mais nova no topo.
 | Toxoplasmose é doença do gato? | pé, etiqueta rosé antes, gigante 138 | F1 F2 F3 F4 F3 F7 F8 (7) | 5 | creme patas, vinho | F8 creme |
 
 **O que o histórico pede pro próximo:**
-- A ceia fechou em F8 sálvia e teve só 2 imagens. O próximo volta a ter mais imagens (4 a 7) e pode fechar em F7 com a Barbara ou em F8 vinho.
+- Os posts dos guias (dez) abriram as variações livres: trio na capa, faixas, meio a meio, números, frase solta. O próximo pode testar foto vertical ao lado do texto na capa e o gráfico de barras em outro assunto.
+- A ceia fechou em F8 sálvia e teve só 2 imagens.
 - Todos usaram creme com patas e vinho. Vale um carrossel sem patas, com creme liso ou sálvia liso.
 - Etiqueta rosé só apareceu uma vez.
 - A capa com foto clara só apareceu uma vez.
