@@ -99,7 +99,7 @@ As estéticas editorial e de adesivo abaixo continuam no sistema, para post avul
 
 ## Tipografia
 
-- **Parkinsans** nos títulos, manchetes, tarjas, punches e números (400, 700, 800). **Manrope** no texto corrido e na moldura (400, destaque em 700). **Caveat** (700) só na palavra escrita à mão da estética de adesivo, uma por slide. As três no Google Fonts; não troque.
+- **Parkinsans** nos títulos, manchetes, tarjas, punches e números (400, 700, 800). **Manrope** no texto corrido e na moldura (400, destaque em 700). **Caveat** (700) só na palavra escrita à mão da estética de adesivo, uma por slide. As três no Google Fonts; não troque. **Exceção: os carrosséis no estilo Figma usam Poppins**, a mesma letra das referências (títulos 600, texto 300/400, negrito 600), pra ficarem leves e delicados como elas.
 - `bf-gasto` aplica a textura de borda gasta das artes do Figma; use na manchete e na tarja, nunca no texto pequeno.
 - Recoleta e Montserrat são do logotipo e do impresso. Não entram no post.
 

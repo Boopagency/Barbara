@@ -107,7 +107,7 @@ Depois de montar, registre a ficha no histórico, com a linha mais nova no topo.
 ## O que nunca muda
 
 - A moldura: símbolo, "by barbara f tatsch" e arroba, sempre nos mesmos lugares.
-- As cores e as fontes do sistema: Parkinsans nos títulos e Manrope no texto.
+- As cores do sistema e a letra das referências: **Poppins** em tudo. Títulos em 600 com espaço normal entre as letras, texto em 300 ou 400, negrito em 600. Nada de 700 ou 800 e nada de letra apertada: é isso que deixa o slide leve.
 - O formato: 1080 × 1350.
 - No máximo um emoji por slide.
 - Um pedido só no último slide.
