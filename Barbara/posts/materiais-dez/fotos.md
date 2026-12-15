@@ -42,3 +42,13 @@ Regras: foto da Barbara ou dos bichos dela (ou de pacientes com autorização). 
 - **Slide 5:** gato tranquilo, de perto.
 
 **Total:** 28 fotos. As que mais pesam (capas): o trio do sofá, a melancia, o abacate, os 3 gatos da FeLV e o filhote.
+
+## Situação em 15/12
+
+Os 8 posts já estão preenchidos com as fotos da pasta "Fotos Extras Barbara" (Pexels) e as fotos da Barbara que já estavam no DS. Slides que ficariam melhores com foto do assunto, se der pra conseguir:
+
+- Rótulo da ração, capa: mão segurando o verso de um saco de ração, sem a marca aparecer (hoje: spitz no fundo escuro).
+- Rótulo da ração, slide 5: dedo apontando a lista de ingredientes (hoje: gatos na manta).
+- Sachê: gato comendo sachê num potinho, sem embalagem (hoje: dois gatos na caminha azul).
+- Frutas: fatias de maçã, melancia, laranja ou abóbora com o cachorro perto (hoje: só cachorros).
+- Também fazem mal, slide 3: abacate cortado com o bicho de olho (hoje: dois filhotes na grama).
