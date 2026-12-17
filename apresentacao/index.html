@@ -105,6 +105,7 @@ b,strong{font-weight:800}
 .ser{display:grid;grid-template-columns:1fr 1fr;gap:30px}
 .ser .card{min-height:290px;padding:38px 46px}
 .ser h3{font:800 50px/1.1 var(--display);margin-bottom:16px;letter-spacing:-.015em}
+.rt{display:inline-block;vertical-align:middle;font:700 18px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;background:var(--creme);color:var(--ameixa);padding:8px 10px;margin-left:10px}
 .ser p{font-size:38px;line-height:1.3}
 
 /* 9 */
@@ -120,10 +121,10 @@ b,strong{font-weight:800}
 
 /* 11 */
 .cal{display:grid;grid-template-columns:1fr 1fr;gap:10px 44px}
-.cal .row{display:flex;align-items:center;gap:22px;padding:26px 0;border-bottom:2px solid rgba(101,58,71,.18);font-size:33px;line-height:1.2}
-.cal .d{font:800 32px/1 var(--display);min-width:110px;color:var(--salvia-700)}
+.cal .row{display:flex;align-items:center;gap:22px;padding:14px 0;border-bottom:2px solid rgba(101,58,71,.18);font-size:29px;line-height:1.2}
+.cal .d{font:800 28px/1 var(--display);min-width:96px;color:var(--salvia-700)}
 .cal .t{flex:1}
-.cal .f{font:700 19px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;background:var(--ameixa);color:var(--creme);padding:9px 12px;border-radius:0}
+.cal .f{font:700 17px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;background:var(--ameixa);color:var(--creme);padding:9px 12px;border-radius:0}
 .cal .f.reel{background:var(--salvia);color:var(--ink)}
 .cal .row.hi .t{font-weight:800}
 
@@ -277,9 +278,9 @@ body:hover #hint{opacity:.55}
   <div class="kick">Pautas fixas, para você não precisar inventar assunto toda semana</div>
   <h2 style="margin-bottom:36px">Séries que facilitam a sua vida</h2>
   <div class="ser">
-    <div class="card a"><h3>Absurdos que eu já ouvi no consultório</h3><p>Com humor, rindo da situação e nunca do tutor.</p></div>
-    <div class="card s"><h3>O desenho de hoje</h3><p>Um desenho da consulta, sem dado de paciente, explicado em 30 segundos.</p></div>
-    <div class="card s"><h3>Troque isso por isso</h3><p>As suas comparações, no formato que você sugeriu.</p></div>
+    <div class="card a"><h3>Absurdos que eu já ouvi no consultório <span class="rt">Reel</span></h3><p>Com humor, rindo da situação e nunca do tutor.</p></div>
+    <div class="card s"><h3>O desenho de hoje <span class="rt">Reel</span></h3><p>Um desenho da consulta, sem dado de paciente, explicado em 30 segundos.</p></div>
+    <div class="card s"><h3>Troque isso por isso <span class="rt">Reel</span></h3><p>As suas comparações, no formato que você sugeriu.</p></div>
     <div class="card a"><h3>Coisas que eu não indico para todo cachorro</h3></div>
   </div>
 </section>
@@ -323,27 +324,12 @@ body:hover #hint{opacity:.55}
 <!-- 11 · Calendário -->
 <section class="s papel" id="s11">
   <div class="sym"></div>
-  <h2 style="font-size:64px;margin-bottom:34px">O que vem até meados de janeiro</h2>
+  <h2 style="font-size:64px;margin-bottom:26px">O que vem até meados de janeiro</h2>
   <div class="cal">
-    <div>
-      <div class="row hi"><span class="d">18/12</span><span class="t">Jaleco branco</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">20/12</span><span class="t">Pós-vacina</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">21/12</span><span class="t">Frutas</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">23/12</span><span class="t">Ceia de Natal</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">26/12</span><span class="t">Levo ele ou deixo em casa?</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">28/12</span><span class="t">V3, V4 ou V5</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">29/12</span><span class="t">Carinho na hora dos fogos</span><span class="f">Carrossel</span></div>
-    </div>
-    <div>
-      <div class="row"><span class="d">30/12</span><span class="t">Rótulo da ração</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">05/01</span><span class="t">Meu gato nunca sai de casa</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">07/01</span><span class="t">Coisas que eu não indico para todo cachorro</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">09/01</span><span class="t">Troca de ração</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">12/01</span><span class="t">Vacinas do cachorro</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">14/01</span><span class="t">Coceira</span><span class="f">Carrossel</span></div>
-      <div class="row"><span class="d">16/01</span><span class="t">O que eu leio primeiro no saco</span><span class="f reel">Reel</span></div>
-    </div>
+    <div><div class="row hi"><span class="d">18/12</span><span class="t">Jaleco branco</span><span class="f">Carrossel</span></div><div class="row"><span class="d">20/12</span><span class="t">Pós-vacina</span><span class="f">Carrossel</span></div><div class="row"><span class="d">21/12</span><span class="t">Frutas</span><span class="f">Carrossel</span></div><div class="row"><span class="d">22/12</span><span class="t">Absurdos que eu já ouvi no consultório</span><span class="f reel">Reel</span></div><div class="row"><span class="d">23/12</span><span class="t">Ceia de Natal</span><span class="f">Carrossel</span></div><div class="row"><span class="d">26/12</span><span class="t">Levo ele ou deixo em casa?</span><span class="f">Carrossel</span></div><div class="row"><span class="d">27/12</span><span class="t">O desenho de hoje</span><span class="f reel">Reel</span></div><div class="row"><span class="d">28/12</span><span class="t">V3, V4 ou V5</span><span class="f">Carrossel</span></div><div class="row"><span class="d">29/12</span><span class="t">Carinho na hora dos fogos</span><span class="f">Carrossel</span></div><div class="row"><span class="d">30/12</span><span class="t">Rótulo da ração</span><span class="f">Carrossel</span></div></div>
+    <div><div class="row"><span class="d">02/01</span><span class="t">Troque isso por isso</span><span class="f reel">Reel</span></div><div class="row"><span class="d">05/01</span><span class="t">Meu gato nunca sai de casa</span><span class="f">Carrossel</span></div><div class="row"><span class="d">07/01</span><span class="t">Coisas que eu não indico para todo cachorro</span><span class="f">Carrossel</span></div><div class="row"><span class="d">08/01</span><span class="t">Absurdos que eu já ouvi no consultório</span><span class="f reel">Reel</span></div><div class="row"><span class="d">09/01</span><span class="t">Troca de ração</span><span class="f">Carrossel</span></div><div class="row"><span class="d">12/01</span><span class="t">Vacinas do cachorro</span><span class="f">Carrossel</span></div><div class="row"><span class="d">13/01</span><span class="t">O desenho de hoje</span><span class="f reel">Reel</span></div><div class="row"><span class="d">14/01</span><span class="t">Coceira</span><span class="f">Carrossel</span></div><div class="row"><span class="d">16/01</span><span class="t">O que eu leio primeiro no saco</span><span class="f reel">Reel</span></div></div>
   </div>
+  <aside class="notes">Os Reels de 22/12, 27/12, 02/01, 08/01 e 13/01 são sugestão nova, saindo das séries do slide 8. Combinar datas e temas com a Barbara. Mais Reels pedem mais captação: ver se uma diária por mês dá conta.</aside>
 </section>
 
 <!-- 12 · Medir -->
