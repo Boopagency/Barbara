@@ -209,6 +209,50 @@ c10 = rep(rep(cs[9], 'Se ele comer alguma coisa da mesa sem você ver e começar
 c1 = rep(cs[0], '<div class="vaga" style="inset:0">', '<div class="vaga" style="inset:0;align-items:flex-end;padding:0 110px 220px">')
 ceia = [c1, c2, c3, cs[3], c5, c6, cs[6], c8, c9, c10, closer('salvia', 'Mande para quem <b>sempre dá um pedacinho escondido</b> na sua família.', 'ceia')]
 
+# ---------------- Nível premium: capas variadas e slides com foto ----------------
+ID.update(calico='77c41306798860c20bbb46a3ed21e9f9', gat_escuro='b8afdf0bfc0c02606a74ced5d1b0531b', laranja='fa3c2581501d2f0224e7a0b94bde10bf',
+          gat_asfalto='6d69ef5611438ad61726d641f2134e4d', estrada='2c20dbac587c30bc1e79d0d7f7b3aecd', husky='71fabb4b9fee14e9584ae30d070cc43f')
+def vidro(cls, pos, miolo):
+    return '<div class="vidro %s" style="%s;display:flex;flex-direction:column;gap:18px">%s</div>' % (cls, pos, miolo)
+def foto_vidro(img, pos, cls, caixa, miolo):  # foto inteira + card de vidro
+    return '<section class="s foto-s">%s%s\n  %s</section>' % (foto(img, pos), CW, vidro(cls, caixa, miolo))
+def quadro(bg, img, pos, miolo, tx=TXE, rot=-1.5):  # foto emoldurada inclinada + texto embaixo
+    return ('<section class="s %s">%s%s\n  <div class="redondo-foto redondo moldura-foto" style="background-image:url(/_blob/%s);background-position:%s;left:90px;top:170px;width:872px;height:600px;transform:rotate(%sdeg)"></div>\n  '
+            '<div class="bloco" style="top:850px;display:flex;flex-direction:column;gap:26px">%s</div></section>') % (bg, tx, C, ID[img], pos, rot, miolo)
+T = lambda t, px=84, cor='#F7F0E4': '<h2 class="titulo" style="margin:0;text-align:left;font-size:%dpx;color:%s">%s</h2>' % (px, cor, t)
+P_ = lambda t, px=44, cor='#F7F0E4': '<p class="corpo" style="margin:0;font-size:%dpx;color:%s">%s</p>' % (px, cor, t)
+
+fogos[0] = foto_vidro('retrato_preto', '30% 22%', '', 'left:70px;right:70px;bottom:120px;align-items:flex-start;background:rgba(247,240,228,.8)',
+    '<span class="etiqueta">[a dúvida de todo réveillon]</span><p class="sub-gigante sub-gigante--escuro" style="font-size:54px;line-height:1.12">Se eu fizer carinho quando ele está com <b>medo dos fogos</b>,</p><p class="gigante gigante--escuro" style="font-size:132px">eu pioro?</p>')
+fogos[4] = foto_vidro('vime', '50% 45%', 'vidro--escuro', 'left:70px;right:70px;bottom:120px',
+    T('Antes da <span style="white-space:nowrap">meia-noite</span>', 80) + P_('Escolha um cantinho longe da rua, com a caminha, um pano com o seu cheiro e água. <b>Se ele preferir outro esconderijo, deixe.</b>', 42))
+fogos[5] = ('<section class="s azulejo" style="color:#3B1E28">%s\n  <div class="card-foto" style="height:700px;background-image:url(/_blob/%s);background-position:50%% 22%%"><div class="tarja-card"><div class="bf-tarja"><span><b>Aqui em casa, na virada,</b></span></div></div></div>\n  '
+            '<div class="bilhete" style="top:880px">[CONFIRMAR COM A BARBARA: o que ela faz com os gatos dela na virada]</div></section>') % (C, ID['b_jaleco'])
+fogos[6] = quadro('vinho', 'gat_escuro', '50% 55%', T('Feche janelas e cortinas.', 96) + P_('Ligue a TV ou uma música em volume normal, para <b>abafar o estouro</b> lá fora.', 46))
+
+tiles = [('b_retrato', '50% 22%'), ('calico', '40% 50%'), ('vime', '50% 50%'), ('gat_escuro', '50% 60%'), ('laranja', '45% 50%'), ('gat_asfalto', '50% 50%')]
+levo[0] = ('<section class="s foto-s"><div style="position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,1fr);gap:10px;background:#F7F0E4">%s</div>%s\n  %s</section>'
+           % (''.join('<img src="/_blob/%s" alt="" style="width:100%%;height:100%%;min-height:0;object-fit:cover;display:block;object-position:%s">' % (ID[i], p) for i, p in tiles), CW,
+              vidro('', 'left:90px;right:90px;top:50%;transform:translateY(-50%);align-items:center;text-align:center;gap:16px',
+                    '<span class="etiqueta">[levo ou deixo?]</span><p class="gigante gigante--escuro" style="font-size:104px;line-height:1">Com 33 gatos em casa, como eu viajo?</p><p class="sub-gigante sub-gigante--escuro" style="font-size:44px">e o que eu digo para quem pergunta <b>se leva ou deixa</b></p>')))
+levo[2] = foto_vidro('manta', '50% 40%', '', 'left:70px;right:70px;bottom:120px;background:rgba(247,240,228,.8)',
+    T('Gato, na maioria das vezes, <u>prefere ficar</u>.', 80, '#653A47') + P_('A casa é o território dele, e trocar de lugar costuma estressar mais do que alguns dias sem você. <b>Alguém de confiança passando todo dia resolve.</b>', 40, '#3B1E28'))
+levo[5] = quadro('vinho', 'estrada', '50% 60%', T('Vai para o litoral?', 104) + P_('Lá tem mais do mosquito que passa <b>o verme do coração</b>. Dá para prevenir, e a conversa com o veterinário é antes de ir.', 46), rot=1.5)
+
+jaleco[0] = foto_vidro('b_jaleco', '50% 14%', 'vidro--escuro', 'left:70px;right:70px;bottom:120px;align-items:flex-start;gap:16px',
+    '<span class="etiqueta">[confissão de veterinária]</span><p class="gigante" style="font-size:100px;line-height:1;text-shadow:none">Eu tenho síndrome do jaleco branco.</p><p class="sub-gigante" style="font-size:46px;text-shadow:none">e isso mudou <b>o jeito que eu vacino</b></p>')
+
+VAGA_IA = '<div class="vaga" style="inset:0;align-items:flex-start;padding:230px 110px 0">%s</div>'
+ceia[0] = ('<section class="s foto-s">%s%s\n  %s</section>' % (VAGA_IA % '[FOTO IA 1: o bicho sentado do lado da mesa da ceia, olhando para a comida]', CW,
+           vidro('', 'left:70px;right:70px;bottom:120px;align-items:flex-start;gap:14px',
+                 '<span class="etiqueta">[ceia de Natal]</span><p class="sub-gigante sub-gigante--escuro" style="font-size:46px">Ele senta do lado da mesa da ceia e te olha <b>daquele jeito</b>.</p><p class="gigante gigante--escuro" style="font-size:128px">Um pedacinho pode?</p>')))
+ceia[1] = ('<section class="s vinho">%s%s\n  <div class="vaga" style="left:90px;top:170px;width:900px;height:520px;border-radius:40px;outline-offset:-24px;align-items:center;padding:0 80px;transform:rotate(-1.5deg)">[FOTO IA 2: a reação dele ao ouvir “pode”]</div>\n  '
+           '<div class="bloco" style="top:740px;display:flex;flex-direction:column;gap:20px"><p class="gigante" style="font-size:190px;line-height:.85;text-shadow:none">Pode.</p>'
+           '<p class="gigante" style="font-size:62px;line-height:1.08;text-shadow:none">Eu também sou tutora, e na minha ceia <u style="text-decoration-thickness:5px;text-underline-offset:10px">eles ganham o deles</u>.</p><p class="corpo" style="margin:0;color:#F7F0E4;font-size:44px">Só precisa ser <b>o pedacinho certo</b>.</p></div></section>') % (TXE, C)
+ceia[3] = foto_vidro('caes_perfil', '50% 35%', 'vidro--escuro', 'left:70px;right:70px;bottom:120px',
+    T('O osso fica na mesa.', 100) + P_('Osso de peru e de frango, depois de cozido, <b>quebra em lasca</b>, e lasca machuca da boca até o intestino.', 44))
+ceia[5] = quadro('creme', 'laranja', '50% 50%', T('A pele do peru e a gordura do pernil parecem <u>inofensivas</u>.', 76, '#653A47') + P_('Num dia de exagero, podem <b>inflamar o pâncreas</b>, e isso dói bastante.', 44, '#3B1E28'), tx=TX)
+
 out = {}
 out['dez-09-jaleco-branco'] = board('dez-09-jaleco-branco', 'Eu tenho síndrome do jaleco branco', jaleco)
 out['dez-01-pos-vacina'] = board('dez-01-pos-vacina', 'Sabe quando você toma a vacina da gripe?', pos)
