@@ -1,0 +1,362 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "carrossel-ceia-de-natal.dc.html": {
+      "h": 4130,
+      "page": "dez",
+      "title": "23/12 · Natal · Ceia de Natal: um pedacinho pode? · 11 slides · foto 9 a subir",
+      "w": 4440,
+      "x": 0,
+      "y": 14490
+    },
+    "carrossel-hora-da-vacina.dc.html": {
+      "h": 2740,
+      "page": "figma",
+      "title": "Carrossel · O que ele tenta te dizer na hora da vacina · 7 slides",
+      "w": 4440,
+      "x": 0,
+      "y": 6320
+    },
+    "carrossel-o-que-seu-pet-diz.dc.html": {
+      "h": 2740,
+      "page": "figma",
+      "title": "O que seu pet tenta te dizer [todos os dias?]",
+      "w": 4440,
+      "x": 0,
+      "y": 12640
+    },
+    "carrossel-prejudiciais.dc.html": {
+      "h": 2740,
+      "page": "figma",
+      "title": "[esses alimentos podem ser] prejudiciais",
+      "w": 4440,
+      "x": 0,
+      "y": 9480
+    },
+    "carrossel-toxoplasmose.dc.html": {
+      "h": 2740,
+      "page": "figma",
+      "title": "Carrossel · Toxoplasmose é doença do gato? · 7 slides",
+      "w": 4440,
+      "x": 0,
+      "y": 0
+    },
+    "carrossel-um-conselho.dc.html": {
+      "h": 2740,
+      "page": "figma",
+      "title": "Carrossel · Se eu pudesse dar só um conselho · 7 slides",
+      "w": 4440,
+      "x": 0,
+      "y": 3160
+    },
+    "dez-01-pos-vacina.dc.html": {
+      "h": 4130,
+      "page": "dez",
+      "title": "20/12 · Tomou vacina hoje? O que é normal depois · 9 slides · print 8 a subir",
+      "w": 4440,
+      "x": 0,
+      "y": 4830
+    },
+    "dez-02-frutas-pode.dc.html": {
+      "h": 4130,
+      "page": "dez",
+      "title": "21/12 · Ele te olha comendo melancia · 9 slides",
+      "w": 4440,
+      "x": 0,
+      "y": 9660
+    },
+    "dez-03-tambem-fazem-mal.dc.html": {
+      "h": 2740,
+      "page": "dez",
+      "title": "Sem data · Quem diria? Esses também fazem mal · 8 slides",
+      "w": 4440,
+      "x": 0,
+      "y": 40690
+    },
+    "dez-04-troca-de-racao.dc.html": {
+      "h": 1350,
+      "page": "dez",
+      "title": "09/01 · Trocou de ração? Vai aos poucos · 1 slide",
+      "w": 1080,
+      "x": 0,
+      "y": 38640
+    },
+    "dez-05-rotulo-da-racao.dc.html": {
+      "h": 4130,
+      "page": "dez",
+      "title": "30/12 · Doutora, eu dou uma ração boa · 10 slides",
+      "w": 4440,
+      "x": 0,
+      "y": 33810
+    },
+    "dez-06-felv.dc.html": {
+      "h": 2740,
+      "page": "dez",
+      "title": "Sem data · FeLV, a leucemia felina · 8 slides",
+      "w": 4440,
+      "x": 0,
+      "y": 44130
+    },
+    "dez-07-sache-e-agua.dc.html": {
+      "h": 1350,
+      "page": "dez",
+      "title": "Sem data · Sachê não é só mimo · 1 slide",
+      "w": 1080,
+      "x": 0,
+      "y": 47570
+    },
+    "dez-08-vacinas-do-gato.dc.html": {
+      "h": 4130,
+      "page": "dez",
+      "title": "28/12 · V3, V4 ou V5: qual o seu gato precisa? · 9 slides",
+      "w": 4440,
+      "x": 0,
+      "y": 24150
+    },
+    "dez-09-jaleco-branco.dc.html": {
+      "h": 4130,
+      "page": "dez",
+      "title": "18/12 · Eu tenho síndrome do jaleco branco · 11 slides · foto 10 a subir",
+      "w": 4440,
+      "x": 0,
+      "y": 0
+    },
+    "dez-10-levo-ou-deixo.dc.html": {
+      "h": 4130,
+      "page": "dez",
+      "title": "26/12 · Levo ele ou deixo em casa? · 9 slides · texto 2 a confirmar",
+      "w": 4440,
+      "x": 0,
+      "y": 19320
+    },
+    "dez-11-fogos.dc.html": {
+      "h": 4130,
+      "page": "dez",
+      "title": "29/12 · Carinho na hora dos fogos · 10 slides · texto 6 a confirmar",
+      "w": 4440,
+      "x": 0,
+      "y": 28980
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-13T20:00:20Z",
+    "v": 1
+  },
+  "designSystems": [
+    {
+      "artifact": "https://claude.ai/artifact/B4SPNurEPg1bCTehrbT5kd",
+      "copiedAt": "2026-11-13T20:00:20Z",
+      "namespace": "barbara",
+      "title": "Barbara Fonseca",
+      "version": "1794599928-573e"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  },
+  "noteOrder": [
+    "dez-titulo-0",
+    "dez-titulo-1",
+    "dez-titulo-2",
+    "dez-titulo-3",
+    "dez-titulo-4",
+    "dez-titulo-5",
+    "dez-titulo-6",
+    "dez-titulo-7",
+    "dez-titulo-8",
+    "dez-titulo-9",
+    "dez-titulo-10",
+    "dez-titulo-11",
+    "figma-titulo-0",
+    "figma-titulo-1",
+    "figma-titulo-2",
+    "figma-titulo-3",
+    "figma-titulo-4"
+  ],
+  "notes": {
+    "figma-titulo-0": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "figma",
+      "text": "Toxoplasmose é doença do gato?",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "figma-titulo-1": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "figma",
+      "text": "Se eu pudesse dar só um conselho",
+      "w": 240,
+      "x": 0,
+      "y": 2860
+    },
+    "figma-titulo-2": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "figma",
+      "text": "O que ele tenta te dizer na hora da vacina",
+      "w": 240,
+      "x": 0,
+      "y": 6020
+    },
+    "figma-titulo-3": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "figma",
+      "text": "[esses alimentos podem ser] prejudiciais",
+      "w": 240,
+      "x": 0,
+      "y": 9180
+    },
+    "figma-titulo-4": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "figma",
+      "text": "O que seu pet tenta te dizer [todos os dias?]",
+      "w": 240,
+      "x": 0,
+      "y": 12340
+    },
+    "dez-titulo-0": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "18/12 · Eu tenho síndrome do jaleco branco",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    },
+    "dez-titulo-1": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "20/12 · Tomou vacina hoje? O que é normal depois",
+      "w": 240,
+      "x": 0,
+      "y": 4530
+    },
+    "dez-titulo-2": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "21/12 · Ele te olha comendo melancia",
+      "w": 240,
+      "x": 0,
+      "y": 9360
+    },
+    "dez-titulo-3": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "23/12 · Natal · Ceia de Natal: um pedacinho pode?",
+      "w": 240,
+      "x": 0,
+      "y": 14190
+    },
+    "dez-titulo-4": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "26/12 · Levo ele ou deixo em casa?",
+      "w": 240,
+      "x": 0,
+      "y": 19020
+    },
+    "dez-titulo-5": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "28/12 · V3, V4 ou V5: qual o seu gato precisa?",
+      "w": 240,
+      "x": 0,
+      "y": 23850
+    },
+    "dez-titulo-6": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "29/12 · Carinho na hora dos fogos",
+      "w": 240,
+      "x": 0,
+      "y": 28680
+    },
+    "dez-titulo-7": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "30/12 · Doutora, eu dou uma ração boa",
+      "w": 240,
+      "x": 0,
+      "y": 33510
+    },
+    "dez-titulo-8": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "09/01 · Trocou de ração? Vai aos poucos",
+      "w": 240,
+      "x": 0,
+      "y": 38340
+    },
+    "dez-titulo-9": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "Sem data · Quem diria? Esses também fazem mal",
+      "w": 240,
+      "x": 0,
+      "y": 40390
+    },
+    "dez-titulo-10": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "Sem data · FeLV, a leucemia felina",
+      "w": 240,
+      "x": 0,
+      "y": 43830
+    },
+    "dez-titulo-11": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "Sem data · Sachê não é só mimo",
+      "w": 240,
+      "x": 0,
+      "y": 47270
+    }
+  },
+  "order": [
+    "dez-09-jaleco-branco.dc.html",
+    "dez-01-pos-vacina.dc.html",
+    "dez-02-frutas-pode.dc.html",
+    "carrossel-ceia-de-natal.dc.html",
+    "dez-10-levo-ou-deixo.dc.html",
+    "dez-08-vacinas-do-gato.dc.html",
+    "dez-11-fogos.dc.html",
+    "dez-05-rotulo-da-racao.dc.html",
+    "dez-04-troca-de-racao.dc.html",
+    "dez-03-tambem-fazem-mal.dc.html",
+    "dez-06-felv.dc.html",
+    "dez-07-sache-e-agua.dc.html",
+    "carrossel-toxoplasmose.dc.html",
+    "carrossel-um-conselho.dc.html",
+    "carrossel-hora-da-vacina.dc.html",
+    "carrossel-prejudiciais.dc.html",
+    "carrossel-o-que-seu-pet-diz.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "dez",
+      "name": "Posts dos guias · dez"
+    },
+    {
+      "id": "figma",
+      "name": "Arquivo · carrosséis antigos (estilo Figma)"
+    }
+  ],
+  "title": "Barbara Fonseca · Posts nov-dez"
+}

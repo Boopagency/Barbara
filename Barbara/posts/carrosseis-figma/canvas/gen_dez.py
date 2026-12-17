@@ -311,6 +311,33 @@ for lst in (jaleco, frutas, levo, fogos):
     for i, sl in enumerate(lst):
         lst[i] = sl.replace('<div class="bilhete" style="top:', '<div class="bilhete" style="left:120px;top:')
 
+
+# ---------------- Rodada 3: explicação do jaleco, gato novo e finais sem CTA ----------------
+ID.update(gato_cadeira='da79205ff07801dc95d8f785548fa4b1')
+def fecho_valor(bg, etiqueta, texto, palavra):  # último slide: só o valor que fica, sem pedir nada
+    escuro = bg in ('ameixa', 'vinho')
+    cor = '#F7F0E4' if escuro else '#653A47'
+    return ('<section class="s %s">%s<p class="fundo-palavra borrado" aria-hidden="true" style="left:-40px;bottom:-40px;opacity:.08">%s</p>%s\n  '
+            '<div style="position:absolute;z-index:2;left:90px;right:90px;top:50%%;transform:translateY(-50%%);display:flex;flex-direction:column;align-items:flex-start;gap:40px"><span class="etiqueta">%s</span>\n  '
+            '<p class="e8-texto" style="position:static;transform:none;margin:0;color:%s;font-size:80px;line-height:1.16">%s</p></div></section>') % (bg, TXE if escuro else TX, palavra, C, etiqueta, cor, texto)
+
+explica = ('<section class="s ameixa">%s<p class="fundo-palavra borrado" aria-hidden="true" style="left:-40px;bottom:-40px;opacity:.1">jaleco</p>%s\n  '
+           '<div class="miolo" style="align-items:flex-start;gap:36px"><span class="etiqueta">o que é</span>\n  '
+           '<p class="gigante" style="font-size:104px;line-height:.98;text-shadow:none">Síndrome do jaleco branco</p>\n  '
+           '<p class="corpo" style="color:#F7F0E4;font-size:48px">É quando a pressão sobe <b>só no consultório</b>, pelo nervoso de estar ali. Em casa, ela fica normal.</p>\n  '
+           '<p class="corpo" style="color:#D9C2C6;font-size:48px;padding-top:30px;border-top:2px solid rgba(247,240,228,.25)">Com eles acontece parecido: no veterinário, <b style="color:#F7F0E4">o coração acelera e a temperatura pode subir</b> só de medo.</p></div></section>') % (TXE, C)
+jaleco[3] = quadro('vinho', 'gato_cadeira', '50% 55%', T('Na minha consulta, a luz fica baixa e toca música.', 76) + P_('Se o gato quiser subir na mesa, <b>ele sobe</b>.', 44)).replace('top:170px;width:872px;height:600px', 'top:160px;width:872px;height:540px').replace('<div class="bloco" style="top:850px;', '<div class="bloco" style="top:770px;')
+jaleco.insert(2, explica)
+jaleco[-1] = fecho_valor('vinho', 'o que fica', 'Um bicho que sai calmo de uma consulta <b>chega mais calmo na próxima</b>.', 'coragem')
+pos[-1] = fecho_valor('ameixa', 'o que fica', 'Quietinho por um ou dois dias é normal. <b>Inchaço no rosto ou falta de ar, não.</b>', 'filhote')
+frutas[-1] = fecho_valor('creme', 'o que fica', 'Fruta é petisco, não refeição: <b>pedacinho pequeno</b>, sem caroço e sem semente.', 'sofá')
+levo[-1] = fecho_valor('ameixa', 'o que fica', 'Gato costuma preferir a casa. Cachorro costuma preferir <b>você</b>.', 'mala')
+fogos[-1] = fecho_valor('creme', 'o que fica', 'Acolher não piora o medo. <b>O que ajuda é você calmo por perto.</b>', 'virada')
+vacinas[-1] = fecho_valor('salvia', 'o que fica', 'A vacina certa é a que combina com <b>a vida que o gato leva</b>.', 'gato')
+ceia[-1] = fecho_valor('salvia', 'o que fica', 'Na ceia, o carinho é <b>o potinho certo</b>, separado antes de a família sentar.', 'ceia')
+rotulo[9] = rotulo[9].replace('</b>. Quer o seu? Me chame no direct 💌', '</b>, para ler o rótulo com calma em casa.')
+assert 'direct' not in rotulo[9] and len(jaleco) == 11
+
 out = {}
 out['dez-09-jaleco-branco'] = board('dez-09-jaleco-branco', 'Eu tenho síndrome do jaleco branco', jaleco)
 out['dez-01-pos-vacina'] = board('dez-01-pos-vacina', 'Sabe quando você toma a vacina da gripe?', pos)
