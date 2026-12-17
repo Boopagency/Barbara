@@ -243,15 +243,73 @@ jaleco[0] = foto_vidro('b_jaleco', '50% 14%', 'vidro--escuro', 'left:70px;right:
     '<span class="etiqueta">[confissão de veterinária]</span><p class="gigante" style="font-size:100px;line-height:1;text-shadow:none">Eu tenho síndrome do jaleco branco.</p><p class="sub-gigante" style="font-size:46px;text-shadow:none">e isso mudou <b>o jeito que eu vacino</b></p>')
 
 VAGA_IA = '<div class="vaga" style="inset:0;align-items:flex-start;padding:230px 110px 0">%s</div>'
-ceia[0] = ('<section class="s foto-s">%s%s\n  %s</section>' % (VAGA_IA % '[FOTO IA 1: o bicho sentado do lado da mesa da ceia, olhando para a comida]', CW,
-           vidro('', 'left:70px;right:70px;bottom:120px;align-items:flex-start;gap:14px',
-                 '<span class="etiqueta">[ceia de Natal]</span><p class="sub-gigante sub-gigante--escuro" style="font-size:46px">Ele senta do lado da mesa da ceia e te olha <b>daquele jeito</b>.</p><p class="gigante gigante--escuro" style="font-size:128px">Um pedacinho pode?</p>')))
+NATAL_POS='50% 30%'
+NATAL_CAIXA='left:70px;right:70px;bottom:110px;align-items:flex-start;gap:12px;padding:40px 54px 46px;background:rgba(247,240,228,.92)'
+ID.update(natal='d7ac8a079a9d9b6dcbff20d08d9d463b')
+ceia[0] = foto_vidro('natal', NATAL_POS, '', NATAL_CAIXA,
+    '<span class="etiqueta">[ceia de Natal]</span><p class="gigante gigante--escuro" style="font-size:112px;line-height:.98">Um pedacinho pode?</p>')
 ceia[1] = ('<section class="s vinho">%s%s\n  <div class="vaga" style="left:90px;top:170px;width:900px;height:520px;border-radius:40px;outline-offset:-24px;align-items:center;padding:0 80px;transform:rotate(-1.5deg)">[FOTO IA 2: a reação dele ao ouvir “pode”]</div>\n  '
            '<div class="bloco" style="top:740px;display:flex;flex-direction:column;gap:20px"><p class="gigante" style="font-size:190px;line-height:.85;text-shadow:none">Pode.</p>'
            '<p class="gigante" style="font-size:62px;line-height:1.08;text-shadow:none">Eu também sou tutora, e na minha ceia <u style="text-decoration-thickness:5px;text-underline-offset:10px">eles ganham o deles</u>.</p><p class="corpo" style="margin:0;color:#F7F0E4;font-size:44px">Só precisa ser <b>o pedacinho certo</b>.</p></div></section>') % (TXE, C)
 ceia[3] = foto_vidro('caes_perfil', '50% 35%', 'vidro--escuro', 'left:70px;right:70px;bottom:120px',
     T('O osso fica na mesa.', 100) + P_('Osso de peru e de frango, depois de cozido, <b>quebra em lasca</b>, e lasca machuca da boca até o intestino.', 44))
 ceia[5] = quadro('creme', 'laranja', '50% 50%', T('A pele do peru e a gordura do pernil parecem <u>inofensivas</u>.', 76, '#653A47') + P_('Num dia de exagero, podem <b>inflamar o pâncreas</b>, e isso dói bastante.', 44, '#3B1E28'), tx=TX)
+
+# ---------------- Revisão de layout (proporção, alinhamento, sobreposição) ----------------
+def retrato(bg, img, pos, titulo, texto, lado='d', tpx=84):
+    escuro = bg in ('vinho', 'ameixa')
+    ct, cc, tx = ('#F7F0E4', '#F7F0E4', TXE) if escuro else (('#3B1E28', '#3B1E28', TX) if bg == 'salvia' else ('#653A47', '#3B1E28', TX))
+    fx, tl, rot = (520, 80, 2) if lado == 'd' else (80, 600, -2)
+    return ('<section class="s %s">%s%s\n  <div class="redondo-foto redondo moldura-foto" style="background-image:url(/_blob/%s);background-position:%s;left:%dpx;top:220px;width:480px;height:660px;box-sizing:border-box;transform:rotate(%sdeg)"></div>\n  '
+            '<div style="position:absolute;z-index:3;left:%dpx;top:220px;width:400px;height:660px;display:flex;align-items:flex-end"><h2 class="titulo" style="text-align:left;font-size:%dpx;color:%s">%s</h2></div>\n  '
+            '<p class="corpo" style="position:absolute;z-index:3;left:80px;right:80px;top:960px;font-size:46px;color:%s">%s</p></section>') % (bg, tx, C, ID[img], pos, fx, rot, tl, tpx, ct, titulo, cc, texto)
+fogos[1] = retrato('vinho', 'b_retrato', '50% 20%', 'Eu vejo de outro jeito.', 'Muita gente ouviu que o carinho “reforça o medo”. Mas <b>medo é emoção</b>, e acolher não ensina ele a ter mais medo.')
+levo[1] = retrato('creme', 'b_jaleco', '50% 20%', 'Aqui em casa,', '[CONFIRMAR COM A BARBARA: como ela resolve quando viaja, em uma ou duas frases]', 'e')
+pos[6] = retrato('vinho', 'b_jaleco', '50% 20%', 'É raro.', 'Se acontecer, <b>me chame e vá ao hospital veterinário 24 horas mais próximo</b>. Não espere passar.', 'd', 120)
+frutas[3] = retrato('creme', 'b_retrato', '50% 18%', 'No consultório,', 'o que eu mais vejo com fruta é <b>o pedaço grande, todo dia</b>. A ração já dá tudo o que ele precisa, e fruta tem açúcar.', 'e', 60)
+vacinas[5] = retrato('salvia', 'b_jaleco', '50% 20%', 'Para escolher,', 'eu olho para a vida do gato: <b>se ele sai de casa</b>, se convive com outros gatos, se vai chegar gato novo.', 'd', 76)
+rotulo[9] = retrato('vinho', 'b_retrato', '50% 20%', 'Todo tutor meu', 'sai da consulta com <b>um guia de ração</b>. Quer o seu? Me chame no direct 💌', 'e')
+
+# texto justificado com buracos
+pos[3] = pos[3].replace('class="bloco corpo justo"', 'class="bloco corpo"')
+# card "Me chame" vazava: cards com altura natural, empilhados
+def cardlist2(titulo, itens, escuro):
+    bg, fg, ln = ('#653A47', '#F7F0E4', 'rgba(247,240,228,.25)') if escuro else ('#F7F0E4', '#3B1E28', 'rgba(101,58,71,.2)')
+    li = ''.join('<li style="padding:11px 0;border-top:1.5px solid %s">%s</li>' % (ln, t) for t in itens)
+    return ('<div style="box-sizing:border-box;padding:30px 34px;border-radius:32px;background:%s;color:%s">'
+            '<p style="margin:0 0 14px;font:600 48px/1 Poppins,sans-serif">%s</p><ul style="margin:0;padding:0;list-style:none;font:400 33px/1.2 Poppins,sans-serif">%s</ul></div>') % (bg, fg, titulo, li)
+pos[7] = ('<section class="s salvia">%s%s\n  <h2 class="bloco titulo" style="top:190px;text-align:left;font-size:80px;color:#3B1E28">Para lembrar na próxima vacina</h2>\n  '
+          '<div style="position:absolute;z-index:2;left:80px;top:420px;width:560px;display:flex;flex-direction:column;gap:22px">%s%s</div>\n  '
+          '<div class="vaga" style="left:670px;top:420px;width:330px;height:790px;border-radius:44px;font-size:28px;padding:40px"><span>[PRINT: o resumo que ela manda no WhatsApp depois da vacina, sem nome do paciente]</span></div></section>') % (
+          TX, C, cardlist2('Normal', ['Dormir mais', 'Comer um pouco menos', 'Um <b>carocinho</b> no local', 'Dor no local'], False),
+          cardlist2('Me chame', ['Inchaço no rosto ou no focinho', '<b>Placas</b> pelo corpo', 'Coceira forte', 'Dificuldade para respirar'], True))
+
+# gato recortado em cima do título
+jaleco[3] = jaleco[3].replace('style="width:880px;font-size:100px"', 'style="width:520px;font-size:84px"').replace('right:-30px;bottom:0;width:560px', 'right:-20px;bottom:0;width:480px')
+
+# duas fotos desalinhadas e tarja colada nas bordas
+frutas[4] = frutas[4].replace('left:550px;top:230px;width:450px;height:560px', 'left:550px;top:180px;width:450px;height:560px').replace(
+    '<div class="bf-tarja bf-tarja--salvia"><span><b>O preparo é o que mais importa</b></span></div>', '<div class="bf-tarja bf-tarja--salvia" style="font-size:54px"><span><b>O preparo é o que mais importa</b></span></div>')
+# tarja de duas linhas colada nas bordas
+jaleco[8] = jaleco[8].replace('<div class="bf-tarja bf-tarja--salvia">', '<div class="bf-tarja bf-tarja--salvia" style="font-size:54px">')
+
+# cartazes: título e lista no mesmo alinhamento
+levo[4] = levo[4].replace('<h2 class="titulo" style="font-size:100px;text-align:center">', '<h2 class="titulo" style="font-size:100px;text-align:left">')
+rotulo[7] = rotulo[7].replace('<h2 class="titulo" style="font-size:92px;text-align:center">6. Quanto de proteína</h2>', '<h2 class="titulo" style="font-size:92px;text-align:left">Quanto de proteína</h2>')
+assert 'text-align:left">Quanto de' in rotulo[7] and 'width:520px' in jaleco[3]
+
+# patas atrás do texto
+rotulo[3] = rotulo[3].replace('right:-120px;bottom:120px;width:420px', 'right:-140px;bottom:-110px;width:420px')
+ceia[2] = ceia[2].replace('right:-120px;top:120px;width:420px', 'right:-170px;top:-130px;width:420px').replace('left:-150px;bottom:260px;width:380px;height:380px', 'left:-170px;bottom:-120px;width:380px;height:380px')
+
+# V3/V4/V5: número sempre na mesma altura ao deslizar
+for i in (2, 3, 4):
+    vacinas[i] = vacinas[i].replace('<div class="miolo" style="align-items:center;text-align:center">', '<div class="miolo" style="align-items:center;text-align:center;justify-content:flex-start;top:400px">')
+
+# bilhete no eixo do card
+for lst in (jaleco, frutas, levo, fogos):
+    for i, sl in enumerate(lst):
+        lst[i] = sl.replace('<div class="bilhete" style="top:', '<div class="bilhete" style="left:120px;top:')
 
 out = {}
 out['dez-09-jaleco-branco'] = board('dez-09-jaleco-branco', 'Eu tenho síndrome do jaleco branco', jaleco)
