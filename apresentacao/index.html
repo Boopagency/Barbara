@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seu Instagram em 2027 · Barbara Fonseca</title>
+<style>
+@font-face{font-family:Parkinsans;src:url(fonts/Parkinsans-latin.woff2) format("woff2");font-weight:300 800}
+@font-face{font-family:Manrope;src:url(fonts/Manrope-400.ttf);font-weight:400}
+@font-face{font-family:Manrope;src:url(fonts/Manrope-500.ttf);font-weight:500}
+@font-face{font-family:Manrope;src:url(fonts/Manrope-700.ttf);font-weight:700}
+@font-face{font-family:Manrope;src:url(fonts/Manrope-800.ttf);font-weight:800}
+@font-face{font-family:Caveat;src:url(fonts/Caveat-700.ttf);font-weight:700}
+
+:root{
+  --ameixa:#653A47; --vinho:#3D101E; --ink:#3B1E28; --creme:#F7F0E4; --papel:#F4EFE6;
+  --salvia:#A0AD90; --salvia-700:#56634A; --ameixa-200:#D9C2C6; --muted:#76606A;
+  --display:"Parkinsans","Manrope",system-ui,sans-serif; --text:"Manrope","Parkinsans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#1d0a11;overflow:hidden;font-family:var(--text)}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center;}
+section.s{position:absolute;inset:0;display:none;overflow:hidden;padding:150px 140px 110px;
+   font:400 34px/1.3 var(--text);letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+section.s.on{display:block}
+section.s::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.22;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 8 -5.1'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23g)'/%3E%3C/svg%3E")}
+.ameixa{background:var(--ameixa);color:var(--creme)}
+.vinho{background:var(--vinho);color:var(--creme)}
+.creme{background:var(--creme);color:var(--ameixa)}
+.papel{background:var(--papel);color:var(--ameixa)}
+.salvia{background:var(--salvia);color:var(--ink)}
+
+/* moldura */
+.sym{position:absolute;left:140px;top:56px;width:58px;height:60px;background:currentColor;
+  -webkit-mask:url(img/simbolo-ameixa.svg) center/contain no-repeat;mask:url(img/simbolo-ameixa.svg) center/contain no-repeat}
+.foot{position:absolute;left:140px;right:140px;bottom:46px;display:flex;justify-content:space-between;
+  font:500 20px/1 var(--text);letter-spacing:.04em;opacity:.7}
+.foot b{font-weight:700}
+
+h1,h2{font-family:var(--display);letter-spacing:-.02em}
+h2{font-weight:800;font-size:76px;line-height:1.04;margin-bottom:44px}
+.kick{font:700 22px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;opacity:.8;margin-bottom:26px}
+.creme .kick,.papel .kick{color:var(--salvia-700);opacity:1}
+b,strong{font-weight:800}
+.photo{border-radius:10px;overflow:hidden;background:#000 center/cover no-repeat}
+.frame{border:10px solid var(--creme)}
+.abs{position:absolute}
+.card{border-radius:10px;padding:34px 38px}
+.card.c{background:var(--creme);color:var(--ameixa)}
+.card.a{background:var(--ameixa);color:var(--creme)}
+.card.s{background:var(--salvia);color:var(--ink)}
+.card.p{background:var(--papel);color:var(--ameixa)}
+.card.w{background:rgba(247,240,228,.1);}
+
+/* 1 capa */
+#s1 h1{font-weight:800;font-size:132px;line-height:.98;letter-spacing:-.035em;margin:0 0 54px}
+#s1 .who{font:700 40px/1.2 var(--display)}
+#s1 .when{font:400 30px/1.2 var(--text);opacity:.8;margin-top:14px}
+#s1 .photo{right:140px;top:110px;width:760px;height:860px}
+#s1 .hand{position:absolute;left:142px;bottom:140px;font:700 78px/1 Caveat,cursive;color:var(--salvia);transform:rotate(-4deg)}
+
+/* 2 */
+.quote{font:700 54px/1.18 var(--display);letter-spacing:-.015em;border-left:10px solid var(--salvia);padding:6px 0 6px 40px;margin-bottom:46px}
+.quote span{font:400 24px/1 var(--text);letter-spacing:.02em;color:var(--muted);display:block;margin-top:14px}
+
+/* 3 */
+.cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
+.cols3 .card{font-size:36px;line-height:1.32;min-height:520px;padding:40px 40px}
+.cols3 .card .n{font:800 96px/1 var(--display);color:var(--salvia-700);margin-bottom:24px}
+.src{margin-top:40px;font-size:24px;line-height:1.5;opacity:.85}
+.src a{color:var(--creme);text-underline-offset:4px}
+
+/* 4 */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.item{display:flex;gap:30px;align-items:flex-start}
+.item .n{font:800 120px/.85 var(--display);color:var(--salvia-700);min-width:100px}
+.item h3{font:800 50px/1.1 var(--display);margin-bottom:16px;letter-spacing:-.015em}
+.item p{font-size:38px;line-height:1.3}
+
+/* 5 */
+.tick{list-style:none}
+.tick li{position:relative;padding-left:50px;margin-bottom:26px;font-size:38px;line-height:1.28}
+.tick li::before{content:"";position:absolute;left:0;top:.42em;width:20px;height:20px;border-radius:50%;background:var(--salvia)}
+.lead{font:700 52px/1.18 var(--display);letter-spacing:-.015em;margin-bottom:34px}
+
+/* 6 */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px}
+.cmp .h{font:800 26px/1 var(--display);letter-spacing:.16em;text-transform:uppercase}
+.cmp .card{font-size:36px;line-height:1.3;padding:34px 40px}
+.cmp .antes{background:#E8DFD0;color:var(--muted)}
+.cmp .depois{background:var(--ameixa);color:var(--creme)}
+.cmp .depois b{color:#fff}
+
+/* 7 */
+.q3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-bottom:44px}
+.q3 .card{font:800 50px/1.12 var(--display);letter-spacing:-.015em;min-height:270px;display:flex;align-items:flex-end}
+.path{display:flex;align-items:stretch;gap:14px}
+.path .step{flex:1;background:var(--creme);color:var(--ameixa);border-radius:10px;padding:26px 22px;font:600 29px/1.25 var(--text);position:relative}
+.path .step i{display:block;font:800 28px/1 var(--display);font-style:normal;color:var(--salvia-700);margin-bottom:12px}
+.path .arr{align-self:center;font:700 34px/1 var(--display)}
+.lbl{font:700 26px/1 var(--display);letter-spacing:.16em;text-transform:uppercase;margin:0 0 20px}
+
+/* 8 */
+.ser{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.ser .card{min-height:290px;padding:38px 46px}
+.ser h3{font:800 50px/1.1 var(--display);margin-bottom:16px;letter-spacing:-.015em}
+.ser p{font-size:38px;line-height:1.3}
+
+/* 9 */
+.need{display:flex;flex-direction:column;gap:18px}
+.need .card{display:flex;gap:26px;align-items:baseline;padding:26px 32px;font-size:32px;line-height:1.28}
+.need .card b{font-family:var(--display);font-weight:800;white-space:nowrap}
+.need .dot{flex:none;width:18px;height:18px;border-radius:50%;background:var(--salvia);position:relative;top:2px}
+
+/* 10 */
+.rot{display:flex;flex-direction:column;gap:18px}
+.rot .card{font-size:36px;line-height:1.28;padding:30px 40px}
+.rot b{font-family:var(--display)}
+
+/* 11 */
+.cal{display:grid;grid-template-columns:1fr 1fr;gap:10px 44px}
+.cal .row{display:flex;align-items:center;gap:22px;padding:26px 0;border-bottom:2px solid rgba(101,58,71,.18);font-size:33px;line-height:1.2}
+.cal .d{font:800 32px/1 var(--display);min-width:110px;color:var(--salvia-700)}
+.cal .t{flex:1}
+.cal .f{font:700 19px/1 var(--display);letter-spacing:.1em;text-transform:uppercase;background:var(--ameixa);color:var(--creme);padding:9px 12px;border-radius:0}
+.cal .f.reel{background:var(--salvia);color:var(--ink)}
+.cal .row.hi .t{font-weight:800}
+
+/* 12 */
+.met{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.met .card{min-height:400px;padding:40px 34px}
+.met h3{font:800 46px/1.1 var(--display);margin-bottom:14px;letter-spacing:-.015em}
+.met p{font-size:32px;line-height:1.3}
+.fill{margin-top:20px;border:3px dashed rgba(59,30,40,.5);border-radius:10px;padding:14px 16px;font:700 22px/1.2 var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--ink)}
+mark{background:var(--creme);color:var(--ameixa);padding:2px 12px;border-radius:4px;font-weight:800}
+.base{margin:52px 0 14px;line-height:1.9;font:700 32px/1.3 var(--display)}
+
+/* 13 */
+.chk{list-style:none}
+.chk li{display:flex;gap:28px;align-items:center;font-size:38px;line-height:1.2;padding:21px 0;border-bottom:2px solid rgba(59,30,40,.2)}
+.chk li::before{content:"";flex:none;width:40px;height:40px;border:4px solid var(--ink);border-radius:6px;background:rgba(247,240,228,.45)}
+
+/* notas */
+.notes{display:none}
+#np{position:fixed;left:0;right:0;bottom:0;max-height:34vh;overflow:auto;background:#fff;color:#2C1820;
+  font:500 20px/1.5 var(--text);padding:18px 28px 22px;border-top:6px solid var(--salvia);display:none;z-index:9}
+#np.on{display:block}
+#np small{display:block;font:700 12px/1 var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--salvia-700);margin-bottom:8px}
+#hint{position:fixed;right:14px;top:10px;font:500 12px/1 var(--text);color:#cdb;opacity:.0;transition:opacity .3s;z-index:9}
+body:hover #hint{opacity:.55}
+
+@media print{
+  @page{size:1920px 1080px;margin:0}
+  html,body{overflow:visible;height:auto;background:none}
+  #stage{position:static;transform:none!important;width:auto;height:auto}
+  section.s{display:block;position:relative;width:1920px;height:1080px;page-break-after:always;break-after:page}
+  #np,#hint{display:none!important}
+}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<!-- 1 · Capa -->
+<section class="s ameixa" id="s1">
+  <div class="sym" style="color:var(--creme)"></div>
+  <div style="position:absolute;left:140px;top:250px;width:900px">
+    <h1>Seu Instagram em 2027</h1>
+    <div class="who">Barbara Fonseca · Médica Veterinária</div>
+    <div class="when">Boop · dezembro de 2026</div>
+  </div>
+  <div class="photo frame abs" style="background-image:url(img/barbara.jpg);background-position:center 30%"></div>
+</section>
+
+<!-- 2 · O que você me disse -->
+<section class="s creme" id="s2">
+  <div class="sym"></div>
+  <div class="kick">O que você me disse</div>
+  <h2 style="font-size:64px;margin-bottom:56px;max-width:1000px">Três frases dos seus áudios de 15/12:</h2>
+  <div style="width:1050px">
+    <div class="quote">“Eu não sei se são postagens que fariam eu mesma me seguir.”</div>
+    <div class="quote">“A pessoa não tá ali pra estudar no meu perfil.”</div>
+    <div class="quote" style="margin-bottom:0">“Eu escuto muito falar que eu sou muito didática.”</div>
+  </div>
+  <div class="photo abs" style="right:140px;top:150px;width:540px;height:810px;background-image:url(img/gato.jpg);background-position:center"></div>
+  <aside class="notes">Abrir mostrando que ouvimos. A estratégia nova saiu dessas três frases. Agradecer os áudios: foram eles que destravaram tudo.</aside>
+</section>
+
+<!-- 3 · O que mudou nas redes -->
+<section class="s vinho" id="s3">
+  <div class="sym"></div>
+  <h2>O que mudou nas redes</h2>
+  <div class="cols3">
+    <div class="card c"><div class="n">1</div>Qualquer IA escreve “10 alimentos que fazem mal para o seu cachorro”. <b>A dica sozinha deixou de diferenciar.</b></div>
+    <div class="card c"><div class="n">2</div>O Instagram dá muito peso a <b>quantas pessoas mandam o post para alguém por mensagem.</b> O Adam Mosseri, chefe do Instagram, coloca os envios entre os três sinais que mais contam.</div>
+    <div class="card c"><div class="n">3</div><b>Carrossel é o formato mais salvo.</b> O Reel é o que mais gera compartilhamento.</div>
+  </div>
+  <div class="src">Fontes: <a href="https://buffer.com/resources//instagram-algorithms/" target="_blank">Buffer, guia do algoritmo 2026</a> · <a href="https://www.socialinsider.io/pt/social-media-benchmarks/instagram-engagement-report" target="_blank">Socialinsider, relatório de engajamento 2026</a></div>
+  <aside class="notes">Explicar por que a leva de dezembro ficou com cara de lista. Ela tinha informação boa, mas pouca Barbara.</aside>
+</section>
+
+<!-- 4 · O que ninguém copia é você -->
+<section class="s creme" id="s4">
+  <div class="sym"></div>
+  <div class="kick">O conteúdo de 2027 sai de quatro lugares</div>
+  <h2 style="margin-bottom:56px">O que ninguém copia é você</h2>
+  <div class="grid2" style="gap:70px 80px">
+    <div class="item"><div class="n">1</div><div><h3>O que você pensa</h3><p>Sua leitura sobre um assunto, o que você vê se repetir no consultório.</p></div></div>
+    <div class="item"><div class="n">2</div><div><h3>A sua rotina</h3><p>A consulta, o atendimento em casa, uma decisão difícil, uma vez em que você mudou de ideia.</p></div></div>
+    <div class="item"><div class="n">3</div><div><h3>A prova</h3><p>O desenho da consulta, o resumo do WhatsApp, o guia em PDF, o certificado de coragem.</p></div></div>
+    <div class="item"><div class="n">4</div><div><h3>As suas opiniões</h3><p>O que você defende e as práticas de que você discorda.</p></div></div>
+  </div>
+  <aside class="notes">Dar um exemplo dela em cada item. Opinião: "nem todo cachorro precisa de antipulgas o ano todo". Rotina: o gato pode subir na mesa. Prova: o desenho. Discordância: não segurar gato pelo cangote.</aside>
+</section>
+
+<!-- 5 · Por que alguém escolhe a Barbara -->
+<section class="s ameixa" id="s5">
+  <div class="sym" style="color:var(--creme)"></div>
+  <div class="photo frame abs" style="left:140px;top:150px;width:520px;height:790px;background-image:url(img/pitbull.jpg);background-position:center 60%"></div>
+  <div class="abs" style="left:760px;top:150px;width:1020px">
+    <div class="kick">Por que alguém escolhe a Barbara</div>
+    <div class="lead">Ninguém escolhe veterinária por uma lista de frutas. As pessoas escolhem em quem confiam com o bicho delas.</div>
+    <div class="lbl" style="color:var(--salvia)">O que gera essa confiança e já é seu</div>
+    <ul class="tick">
+      <li>Você explica o porquê de cada prescrição.</li>
+      <li>Você não indica o que o animal não precisa.</li>
+      <li>Luz baixa, música e petisco na vacina, mesmo quando o tutor diz que não precisa.</li>
+      <li>Se o bicho está apavorado, a vacina fica para outro dia.</li>
+      <li>Coração você encaminha na hora.</li>
+    </ul>
+  </div>
+  <aside class="notes">O perfil passa a mostrar isso em todo post, e a dica vira o pretexto.</aside>
+</section>
+
+<!-- 6 · Antes e depois -->
+<section class="s papel" id="s6">
+  <div class="sym"></div>
+  <div class="kick">Lado a lado, o mesmo tema</div>
+  <h2 style="font-size:64px;margin-bottom:34px">Antes e depois</h2>
+  <div class="cmp">
+    <div class="h" style="color:var(--muted)">Antes</div><div class="h" style="color:var(--salvia-700)">Depois</div>
+    <div class="card antes">“Você sabe ler o rótulo da ração?” e seis critérios em lista</div>
+    <div class="card depois"><b>“Doutora, eu dou uma ração boa.”</b> Vamos virar o saco? E depois “troque isso por isso”, com as suas comparações</div>
+    <div class="card antes">“Trocou de ração? Vá aos poucos” e uma tabela</div>
+    <div class="card depois"><b>“Doutora, tentei aquela ração boa, mas deu diarreia e eu desisti.”</b> Quase sempre faltou a troca gradual</div>
+    <div class="card antes">“O que ele tenta te dizer na hora da vacina”</div>
+    <div class="card depois"><b>“Eu tenho síndrome do jaleco branco.”</b> E isso mudou o jeito que eu vacino.</div>
+  </div>
+  <aside class="notes">As três capas novas saíram de coisas que ela falou. É a prova de que o material dela vira conteúdo melhor.</aside>
+</section>
+
+<!-- 7 · Como cada post vai ser montado -->
+<section class="s salvia" id="s7">
+  <div class="sym"></div>
+  <div class="kick">Como cada post vai ser montado</div>
+  <h2 style="font-size:60px;margin-bottom:40px">Todo post responde três perguntas antes de ser escrito</h2>
+  <div class="q3">
+    <div class="card a">O que ele mostra de você?</div>
+    <div class="card a">O que vale a pena salvar?</div>
+    <div class="card a">Para quem a pessoa vai mandar?</div>
+  </div>
+  <div class="lbl">Caminho de um carrossel</div>
+  <div class="path">
+    <div class="step"><i>1</i>Capa com uma cena ou uma dúvida</div><div class="arr">→</div>
+    <div class="step"><i>2</i>O slide 2 já responde</div><div class="arr">→</div>
+    <div class="step"><i>3</i>A sua prova ou a sua história</div><div class="arr">→</div>
+    <div class="step"><i>4</i>O porquê, com uma comparação do seu jeito</div><div class="arr">→</div>
+    <div class="step"><i>5</i>Uma tela para guardar</div><div class="arr">→</div>
+    <div class="step"><i>6</i>Um convite só</div>
+  </div>
+</section>
+
+<!-- 8 · Séries -->
+<section class="s creme" id="s8">
+  <div class="sym"></div>
+  <div class="kick">Pautas fixas, para você não precisar inventar assunto toda semana</div>
+  <h2 style="margin-bottom:36px">Séries que facilitam a sua vida</h2>
+  <div class="ser">
+    <div class="card a"><h3>Absurdos que eu já ouvi no consultório</h3><p>Com humor, rindo da situação e nunca do tutor.</p></div>
+    <div class="card s"><h3>O desenho de hoje</h3><p>Um desenho da consulta, sem dado de paciente, explicado em 30 segundos.</p></div>
+    <div class="card s"><h3>Troque isso por isso</h3><p>As suas comparações, no formato que você sugeriu.</p></div>
+    <div class="card a"><h3>Coisas que eu não indico para todo cachorro</h3></div>
+  </div>
+</section>
+
+<!-- 9 · Por que eu preciso de você -->
+<section class="s vinho" id="s9">
+  <div class="sym"></div>
+  <div class="abs" style="left:140px;top:150px;width:660px">
+    <div class="kick">Por que eu preciso de você</div>
+    <h2 style="font-size:58px;margin-bottom:34px">A agência e a IA escrevem bem, mas não viveram o seu consultório.</h2>
+    <p style="font-size:34px;line-height:1.3;margin-bottom:40px">Sem o seu material, o perfil volta a ser lista de dica.</p>
+    <div class="photo abs" style="position:relative;width:660px;height:330px;background-image:url(img/ultrassom.jpg);background-position:center 40%"></div>
+  </div>
+  <div class="abs need" style="left:900px;top:150px;width:880px">
+    <div class="lbl" style="margin-bottom:6px;color:var(--salvia)">O que eu preciso</div>
+    <div class="card c"><span class="dot"></span><div><b>Áudios curtos, de uns 30 segundos.</b> Eu mando as perguntas, e você responde quando puder.</div></div>
+    <div class="card c"><span class="dot"></span><div><b>Fotos reais:</b> os seus bichos, uma carteirinha com o nome coberto, um desenho de consulta, a sua mão no saco de ração.</div></div>
+    <div class="card c"><span class="dot"></span><div><b>As suas comparações</b> para os termos técnicos.</div></div>
+    <div class="card c"><span class="dot"></span><div><b>A sua lista</b> de opiniões e de práticas de que você discorda, para validar.</div></div>
+    <div class="card c"><span class="dot"></span><div><b>Revisão clínica</b> do que eu marcar. Nenhuma afirmação técnica sai sem você ver.</div></div>
+  </div>
+  <aside class="notes">Este é o coração da reunião. Mostrar que o pedido é pequeno e que cada item vira um post melhor.</aside>
+</section>
+
+<!-- 10 · Rotina -->
+<section class="s creme" id="s10">
+  <div class="sym"></div>
+  <div class="abs" style="left:140px;top:150px;width:1060px">
+    <h2 style="margin-bottom:34px">Como fica a sua rotina</h2>
+    <div class="rot">
+      <div class="card a"><b>Uma diária de gravação por mês</b> com a Boop, mais o que você capturar no celular.</div>
+      <div class="card s"><b>Perguntas por WhatsApp</b> toda semana, para responder por áudio.</div>
+      <div class="card a"><b>Aprovação em até 2 dias</b> pelo portal, como já fazemos.</div>
+      <div class="card s"><b>Você decide quanto aparece.</b> Dá para começar com a voz e as mãos e ir aparecendo mais aos poucos.</div>
+    </div>
+  </div>
+  <div class="photo frame abs" style="right:140px;top:150px;width:470px;height:790px;background-image:url(img/consultorio.jpg);background-position:center 35%;border-color:var(--ameixa)"></div>
+  <aside class="notes">Ela contou no briefing que o Instagram já pesou para ela. Não citar isso no slide. Se ela puxar o assunto, perguntar como seria uma presença que não pese. O último item existe por isso.</aside>
+</section>
+
+<!-- 11 · Calendário -->
+<section class="s papel" id="s11">
+  <div class="sym"></div>
+  <h2 style="font-size:64px;margin-bottom:34px">O que vem até meados de janeiro</h2>
+  <div class="cal">
+    <div>
+      <div class="row hi"><span class="d">18/12</span><span class="t">Jaleco branco</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">20/12</span><span class="t">Pós-vacina</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">21/12</span><span class="t">Frutas</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">23/12</span><span class="t">Ceia de Natal</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">26/12</span><span class="t">Levo ele ou deixo em casa?</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">28/12</span><span class="t">V3, V4 ou V5</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">29/12</span><span class="t">Carinho na hora dos fogos</span><span class="f">Carrossel</span></div>
+    </div>
+    <div>
+      <div class="row"><span class="d">30/12</span><span class="t">Rótulo da ração</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">05/01</span><span class="t">Meu gato nunca sai de casa</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">07/01</span><span class="t">Coisas que eu não indico para todo cachorro</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">09/01</span><span class="t">Troca de ração</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">12/01</span><span class="t">Vacinas do cachorro</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">14/01</span><span class="t">Coceira</span><span class="f">Carrossel</span></div>
+      <div class="row"><span class="d">16/01</span><span class="t">O que eu leio primeiro no saco</span><span class="f reel">Reel</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · Medir -->
+<section class="s salvia" id="s12">
+  <div class="sym"></div>
+  <h2 style="margin-bottom:46px">Como vamos medir</h2>
+  <div class="met">
+    <div class="card c"><div><h3>Envios por alcance</h3><p>Quantas pessoas mandam o post para alguém.</p></div></div>
+    <div class="card c"><div><h3>Salvamentos</h3></div></div>
+    <div class="card c"><div><h3>Mensagens no direct</h3><p>Pedindo consulta ou tirando dúvida.</p></div></div>
+    <div class="card c"><div><h3>Seguidores da região de Curitiba</h3></div></div>
+  </div>
+  <div class="base">Ponto de partida (novembro): alcance <mark>[PREENCHER]</mark> · salvamentos <mark>[PREENCHER]</mark> · envios <mark>[PREENCHER]</mark> · seguidores <mark>[PREENCHER]</mark></div>
+  <aside class="notes">Puxar os números do Instagram antes da reunião. Os relatórios de outubro no Boop Admin estão vazios.</aside>
+</section>
+
+<!-- 13 · Decisões -->
+<section class="s ameixa" id="s13">
+  <div class="sym" style="color:var(--creme)"></div>
+  <div class="photo frame abs" style="left:140px;top:150px;width:520px;height:790px;background-image:url(img/carinho.jpg);background-position:center"></div>
+  <div class="abs" style="left:760px;top:140px;width:1020px">
+    <h2 style="font-size:64px;margin-bottom:26px">O que decidimos hoje</h2>
+    <ul class="chk" style="color:var(--creme)">
+      <li>Aprovar o jaleco branco e o pós-vacina</li>
+      <li>Data da primeira diária de gravação de janeiro</li>
+      <li>Se podemos citar marca de ração ou de produto</li>
+      <li>Se o aviso de “caráter educativo” vai em todas as legendas</li>
+      <li>Os critérios que você usa para escolher as vacinas do gato</li>
+      <li>A lista de absurdos, quando você puder</li>
+      <li>Quanto você quer aparecer em vídeo</li>
+    </ul>
+  </div>
+  <aside class="notes">Fechar com as decisões na tela e registrar tudo no Boop Admin depois da reunião.</aside>
+</section>
+
+</div>
+<div id="np"></div>
+<div id="hint">← → navegar · N notas · F tela cheia</div>
+
+<script>
+const S=[...document.querySelectorAll('section.s')],st=document.getElementById('stage'),np=document.getElementById('np');
+// rodapé automático em todos menos a capa
+S.forEach((s,i)=>{if(i){const f=document.createElement('div');f.className='foot';f.innerHTML=`<span><b>Barbara Fonseca</b> · Boop</span><span>${i+1} / ${S.length}</span>`;s.appendChild(f)}});
+let i=Math.max(0,Math.min(S.length-1,(parseInt(location.hash.slice(1))||1)-1));
+function show(n){i=Math.max(0,Math.min(S.length-1,n));S.forEach((s,k)=>s.classList.toggle('on',k===i));
+  history.replaceState(null,'','#'+(i+1));
+  const n_=S[i].querySelector('.notes');np.innerHTML=`<small>Notas do Jabez · slide ${i+1}</small>`+(n_?n_.innerHTML:'<i>Sem notas neste slide.</i>')}
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform=`translate(-50%,-50%) scale(${k})`}
+addEventListener('hashchange',()=>show((parseInt(location.hash.slice(1))||1)-1));addEventListener('resize',fit);fit();show(i);
+addEventListener('keydown',e=>{
+  if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].includes(e.key))show(i+1);
+  else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key))show(i-1);
+  else if(e.key==='Home')show(0);else if(e.key==='End')show(S.length-1);
+  else if(e.key==='n'||e.key==='N')np.classList.toggle('on');
+  else if(e.key==='f'||e.key==='F')document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+});
+addEventListener('click',e=>{if(e.target.closest('a'))return;show(e.clientX>innerWidth/3?i+1:i-1)});
+</script>
+</body>
+</html>
