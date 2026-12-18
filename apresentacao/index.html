@@ -142,6 +142,16 @@ mark{background:var(--creme);color:var(--ameixa);padding:2px 12px;border-radius:
 .chk li{display:flex;gap:28px;align-items:center;font-size:38px;line-height:1.2;padding:21px 0;border-bottom:2px solid rgba(59,30,40,.2)}
 .chk li::before{content:"";flex:none;width:40px;height:40px;border:4px solid var(--ink);border-radius:6px;background:rgba(247,240,228,.45)}
 
+
+/* exemplo: jaleco branco */
+.trio{display:flex;justify-content:space-between;align-items:flex-start;margin-top:6px}
+.trio figure{width:480px}
+.trio img{display:block;width:480px;height:600px;object-fit:cover;border-radius:10px;box-shadow:0 14px 34px rgba(59,30,40,.22)}
+.trio figcaption{margin-top:18px;font:600 30px/1.25 var(--text)}
+.trio figcaption i{font:800 28px/1 var(--display);font-style:normal;color:var(--salvia-700);margin-right:10px}
+.todos{display:grid;grid-template-columns:repeat(5,1fr);gap:24px 26px;justify-items:center}
+.todos img{display:block;width:256px;height:320px;object-fit:cover;border-radius:8px;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+
 /* notas */
 .notes{display:none}
 #np{position:fixed;left:0;right:0;bottom:0;max-height:34vh;overflow:auto;background:#fff;color:#2C1820;
@@ -272,7 +282,32 @@ body:hover #hint{opacity:.55}
   </div>
 </section>
 
-<!-- 8 · Séries -->
+<!-- 8 · Exemplo: jaleco branco (3 slides) -->
+<section class="s papel" id="s8a">
+  <div class="sym"></div>
+  <div class="kick">Exemplo real: o carrossel de 18/12</div>
+  <h2 style="font-size:64px;margin-bottom:26px">Na prática: o jaleco branco</h2>
+  <div class="trio">
+    <figure><img src="img/jaleco-1.jpg" alt="Capa do carrossel do jaleco branco"><figcaption><i>1</i>Capa com uma cena ou uma dúvida</figcaption></figure>
+    <figure><img src="img/jaleco-3.jpg" alt="Slide sobre a síndrome do jaleco branco"><figcaption><i>4</i>O porquê, com uma comparação do seu jeito</figcaption></figure>
+    <figure><img src="img/jaleco-9.jpg" alt="Slide para salvar"><figcaption><i>5</i>Uma tela para guardar</figcaption></figure>
+  </div>
+  <aside class="notes">Mostrar que o caminho do slide anterior já existe num post pronto, feito com o que ela contou nos áudios. Passo 1 é a capa, passo 4 é o slide 3 do post (a comparação com o médico), passo 5 é o slide 9 (para salvar).</aside>
+</section>
+
+<!-- 9 · Carrossel completo -->
+<section class="s vinho" id="s8b">
+  <div class="sym"></div>
+  <div class="kick">Do começo ao fim</div>
+  <h2 style="font-size:64px;margin-bottom:26px">O carrossel inteiro, 18/12</h2>
+  <div class="todos">
+    <img src="img/jaleco-1.jpg" alt=""><img src="img/jaleco-2.jpg" alt=""><img src="img/jaleco-3.jpg" alt=""><img src="img/jaleco-4.jpg" alt=""><img src="img/jaleco-5.jpg" alt="">
+    <img src="img/jaleco-6.jpg" alt=""><img src="img/jaleco-7.jpg" alt=""><img src="img/jaleco-8.jpg" alt=""><img src="img/jaleco-9.jpg" alt=""><img src="img/jaleco-11.jpg" alt="">
+  </div>
+  <aside class="notes">São 11 slides no post. O slide 10 (o certificado de coragem) está fora daqui porque a foto ainda vai subir.</aside>
+</section>
+
+<!-- 10 · Séries -->
 <section class="s creme" id="s8">
   <div class="sym"></div>
   <div class="kick">Pautas fixas, para você não precisar inventar assunto toda semana</div>
@@ -329,7 +364,7 @@ body:hover #hint{opacity:.55}
     <div><div class="row hi"><span class="d">18/12</span><span class="t">Jaleco branco</span><span class="f">Carrossel</span></div><div class="row"><span class="d">20/12</span><span class="t">Pós-vacina</span><span class="f">Carrossel</span></div><div class="row"><span class="d">21/12</span><span class="t">Frutas</span><span class="f">Carrossel</span></div><div class="row"><span class="d">22/12</span><span class="t">Absurdos que eu já ouvi no consultório</span><span class="f reel">Reel</span></div><div class="row"><span class="d">23/12</span><span class="t">Ceia de Natal</span><span class="f">Carrossel</span></div><div class="row"><span class="d">26/12</span><span class="t">Levo ele ou deixo em casa?</span><span class="f">Carrossel</span></div><div class="row"><span class="d">27/12</span><span class="t">O desenho de hoje</span><span class="f reel">Reel</span></div><div class="row"><span class="d">28/12</span><span class="t">V3, V4 ou V5</span><span class="f">Carrossel</span></div><div class="row"><span class="d">29/12</span><span class="t">Carinho na hora dos fogos</span><span class="f">Carrossel</span></div><div class="row"><span class="d">30/12</span><span class="t">Rótulo da ração</span><span class="f">Carrossel</span></div></div>
     <div><div class="row"><span class="d">02/01</span><span class="t">Troque isso por isso</span><span class="f reel">Reel</span></div><div class="row"><span class="d">05/01</span><span class="t">Meu gato nunca sai de casa</span><span class="f">Carrossel</span></div><div class="row"><span class="d">07/01</span><span class="t">Coisas que eu não indico para todo cachorro</span><span class="f">Carrossel</span></div><div class="row"><span class="d">08/01</span><span class="t">Absurdos que eu já ouvi no consultório</span><span class="f reel">Reel</span></div><div class="row"><span class="d">09/01</span><span class="t">Troca de ração</span><span class="f">Carrossel</span></div><div class="row"><span class="d">12/01</span><span class="t">Vacinas do cachorro</span><span class="f">Carrossel</span></div><div class="row"><span class="d">13/01</span><span class="t">O desenho de hoje</span><span class="f reel">Reel</span></div><div class="row"><span class="d">14/01</span><span class="t">Coceira</span><span class="f">Carrossel</span></div><div class="row"><span class="d">16/01</span><span class="t">O que eu leio primeiro no saco</span><span class="f reel">Reel</span></div></div>
   </div>
-  <aside class="notes">Os Reels de 22/12, 27/12, 02/01, 08/01 e 13/01 são sugestão nova, saindo das séries do slide 8. Combinar datas e temas com a Barbara. Mais Reels pedem mais captação: ver se uma diária por mês dá conta.</aside>
+  <aside class="notes">Os Reels de 22/12, 27/12, 02/01, 08/01 e 13/01 são sugestão nova, saindo das séries do slide 10. Combinar datas e temas com a Barbara. Mais Reels pedem mais captação: ver se uma diária por mês dá conta.</aside>
 </section>
 
 <!-- 12 · Medir -->
