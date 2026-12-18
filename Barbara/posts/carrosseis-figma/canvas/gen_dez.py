@@ -356,6 +356,33 @@ diz = [
  fecho_valor('vinho', 'o que fica', 'Quem convive com ele todos os dias percebe primeiro. <b>Uma mudança no jeito dele já é uma informação importante.</b>', 'sinais'),
 ]
 
+# ---------------- Rodada 4: texto do jaleco reescrito pela Barbara (WhatsApp 18/12) ----------------
+jaleco[1] = rep(rep(jaleco[1], '<h2 class="titulo" style="text-align:left;font-size:100px">Quando eu vou ao médico, mesmo calma, <u>a minha pressão sobe</u>.</h2>',
+    '<h2 class="titulo" style="text-align:left;font-size:84px">Quando vou ao médico, mesmo me sentindo tranquila, <u>minha pressão resolve subir</u>.</h2>'),
+    '<p class="corpo">Vários médicos já me disseram que <b>é o jaleco</b>.</p>',
+    '<p class="corpo">E não foi uma ou duas vezes! Já ouvi de vários médicos que isso pode ser <b>a famosa síndrome do jaleco branco</b>.</p>')
+jaleco[2] = ('<section class="s ameixa">%s<p class="fundo-palavra borrado" aria-hidden="true" style="left:-40px;bottom:-40px;opacity:.1">jaleco</p>%s\n  '
+           '<div class="miolo" style="align-items:flex-start;gap:34px"><span class="etiqueta">mas afinal,</span>\n  '
+           '<p class="gigante" style="font-size:92px;line-height:1;text-shadow:none">O que é a síndrome do jaleco branco?</p>\n  '
+           '<p class="corpo" style="color:#F7F0E4;font-size:46px">É quando a pressão arterial fica <b>mais alta no consultório médico</b>, mas apresenta valores normais fora daquele ambiente.</p>\n  '
+           '<p class="corpo" style="color:#D9C2C6;font-size:46px;padding-top:30px;border-top:2px solid rgba(247,240,228,.25)">E sabe o que é interessante? <b style="color:#F7F0E4">Com nossos pacientes também podem acontecer respostas parecidas!</b></p></div></section>') % (TXE, C)
+jaleco[3] = rep(jaleco[3], 'Orelha para trás, olho arregalado, corpo encolhido, rabo escondido. <b>Ele está com medo e tentando se proteger.</b>',
+    'Orelhinhas para trás, olhos arregalados, corpo encolhido, rabinho escondido... <b>São alguns dos sinais que podem indicar medo ou desconforto.</b>')
+jaleco[4] = quadro('vinho', 'gato_cadeira', '50% 55%', T('Durante a consulta, quando necessário,', 72) + P_('diminuímos o tom de voz, deixamos a iluminação mais suave e colocamos uma musiquinha tranquila. <b>Deixo os pacientes subirem na mesa e no computador: o consultório passa a ser deles.</b>', 40)).replace(
+    'top:170px;width:872px;height:600px', 'top:160px;width:872px;height:520px').replace('<div class="bloco" style="top:850px;', '<div class="bloco" style="top:745px;')
+jaleco[5] = rep(rep(rep(jaleco[5], '<h2 class="titulo" style="font-size:108px">E tem <u>petisco</u>.</h2>', '<h2 class="titulo" style="font-size:78px">E, claro, quando possível, também temos <u>petiscos</u>!</h2>'),
+    '<p class="corpo" style="text-align:center;margin-top:30px;font-size:46px">Muita gente me fala: “Doutora, não precisa, ela é de boa pra vacina.”</p>',
+    '<p class="corpo" style="text-align:center;margin-top:30px;font-size:42px">Mesmo quando o tutor comenta que o paciente é supertranquilo para vacinar, gosto de utilizar <b>estratégias de distração e reforço positivo</b>.</p>'),
+    '<p class="fecho" style="text-align:center;margin-top:30px;color:#653A47">Eu sei. Mas eu quero.</p>',
+    '<p class="fecho" style="text-align:center;margin-top:30px;font-size:46px;color:#653A47">Afinal, se podemos tornar aquele momento mais agradável, por que não?</p>')
+jaleco[6] = rep(rep(jaleco[6], '<span>Enquanto ele come,</span><span><b>eu aplico</b></span>', '<span>Enquanto ele aproveita o petisco,</span><span><b>eu aproveito para vacinar!</b></span>').replace('<div class="bf-tarja"><span>Enquanto ele aproveita', '<div class="bf-tarja" style="font-size:44px"><span>Enquanto ele aproveita'),
+    'E ele nem sente. Eu até brinco que a enfermeira podia me dar <b>um chocolate</b> quando é a minha vez.', 'Muitas vezes, o paciente fica tão envolvido com a comidinha que <b>mal reage à aplicação</b>.')
+jaleco[8] = '<section class="s salvia">%s%s%s\n  <h2 class="bloco titulo" style="top:260px;text-align:left;font-size:80px;color:#3B1E28">Antes da próxima consulta</h2>\n  %s</section>' % (TX, C, SAVE, checklist('Para ele chegar mais calmo', [
+    'Deixe a caixa de transporte <b>aberta na sala</b> alguns dias antes, com um paninho com cheiro de casa.',
+    'Experimente <b>feromônios sintéticos</b> (há versões para cão e para gato).',
+    'Em alguns casos, podem ser recomendados <b>ansiolíticos</b> antes da consulta, como trazodona ou gabapentina, <b>sempre com orientação veterinária</b>.'], 470))
+jaleco[8] = jaleco[8].replace('font:400 40px/1.28', 'font:400 36px/1.26')
+
 out = {}
 out['dez-09-jaleco-branco'] = board('dez-09-jaleco-branco', 'Eu tenho síndrome do jaleco branco', jaleco)
 out['dez-01-pos-vacina'] = board('dez-01-pos-vacina', 'Sabe quando você toma a vacina da gripe?', pos)
