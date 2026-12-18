@@ -383,6 +383,11 @@ jaleco[8] = '<section class="s salvia">%s%s%s\n  <h2 class="bloco titulo" style=
     'Em alguns casos, podem ser recomendados <b>ansiolíticos</b> antes da consulta, como trazodona ou gabapentina, <b>sempre com orientação veterinária</b>.'], 470))
 jaleco[8] = jaleco[8].replace('font:400 40px/1.28', 'font:400 36px/1.26')
 
+# ---- Rodada 5: certificado de coragem real no slide 10 do jaleco ----
+ID.update(certificado='bd951599ddc98803751df8eb678f0040')
+jaleco[9] = ('<section class="s vinho">%s%s\n  <div class="grupo-topo"><div class="bf-tarja bf-tarja--salvia" style="font-size:58px"><span>No fim, todo paciente ganha</span><span><b>um certificado de coragem</b> 🏅</span></div></div>\n  '
+             '<img src="/_blob/%s" alt="" style="position:absolute;z-index:2;left:80px;top:480px;width:920px;height:650px;object-fit:cover;border-radius:18px;transform:rotate(-2deg);box-shadow:0 30px 60px rgba(20,6,12,.45)"></section>') % (TXE, C, ID['certificado'])
+
 out = {}
 out['dez-09-jaleco-branco'] = board('dez-09-jaleco-branco', 'Eu tenho síndrome do jaleco branco', jaleco)
 out['dez-01-pos-vacina'] = board('dez-01-pos-vacina', 'Sabe quando você toma a vacina da gripe?', pos)
