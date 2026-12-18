@@ -137,6 +137,14 @@
       "w": 4440,
       "x": 0,
       "y": 28980
+    },
+    "dez-12-o-que-ele-tenta-dizer.dc.html": {
+      "h": 4130,
+      "page": "dez",
+      "title": "Refeito · O que ele tenta te dizer · 9 slides · substitui o post de 22/11",
+      "w": 4440,
+      "x": 0,
+      "y": 49620
     }
   },
   "createdOnFiles": {
@@ -168,6 +176,7 @@
     "dez-titulo-9",
     "dez-titulo-10",
     "dez-titulo-11",
+    "dez-titulo-12",
     "figma-titulo-0",
     "figma-titulo-1",
     "figma-titulo-2",
@@ -327,6 +336,15 @@
       "w": 240,
       "x": 0,
       "y": 47270
+    },
+    "dez-titulo-12": {
+      "kind": "title1",
+      "maxW": 4440,
+      "page": "dez",
+      "text": "Refeito · O que ele tenta te dizer",
+      "w": 240,
+      "x": 0,
+      "y": 49320
     }
   },
   "order": [
@@ -342,6 +360,7 @@
     "dez-03-tambem-fazem-mal.dc.html",
     "dez-06-felv.dc.html",
     "dez-07-sache-e-agua.dc.html",
+    "dez-12-o-que-ele-tenta-dizer.dc.html",
     "carrossel-toxoplasmose.dc.html",
     "carrossel-um-conselho.dc.html",
     "carrossel-hora-da-vacina.dc.html",

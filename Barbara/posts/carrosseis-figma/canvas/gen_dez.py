@@ -338,6 +338,24 @@ ceia[-1] = fecho_valor('salvia', 'o que fica', 'Na ceia, o carinho é <b>o potin
 rotulo[9] = rotulo[9].replace('</b>. Quer o seu? Me chame no direct 💌', '</b>, para ler o rótulo com calma em casa.')
 assert 'direct' not in rotulo[9] and len(jaleco) == 11
 
+# ---------------- O que ele tenta te dizer (refeito: estilo dos guias, sem meme, registro formal) ----------------
+ID.update(laranja_cima='d12d1b4c2c0675abb85ce6654e4a71e3', cama_azul='23d0a8d654c3edf2602bcc3842a37ee7', goldens='6c3147df3d1a6c8441d9f842aa2bb40c', husky='71fabb4b9fee14e9584ae30d070cc43f')
+diz = [
+ foto_vidro('laranja_cima', '50% 30%', '', 'left:70px;right:70px;bottom:120px;align-items:flex-start;gap:14px;background:rgba(247,240,228,.88)',
+    '<span class="etiqueta">[todos os dias]</span><p class="gigante gigante--escuro" style="font-size:108px;line-height:.98">O que ele tenta te dizer</p><p class="sub-gigante sub-gigante--escuro" style="font-size:46px">sem dizer <b>uma palavra</b></p>'),
+ retrato('creme', 'b_retrato', '50% 20%', 'Na consulta,', 'antes de examinar, eu observo: como ele entra na sala, onde prefere ficar, para onde olha. <b>O corpo conta muita coisa antes de qualquer exame.</b>', 'e', 76),
+ quadro('vinho', 'cama_azul', '50% 50%', T('A piscada lenta', 96) + P_('Quando o gato olha para você e fecha os olhos devagar, ele está tranquilo ao seu lado. <b>Experimente responder do mesmo jeito.</b>', 44)),
+ foto_vidro('quintal', '50% 60%', 'vidro--escuro', 'left:70px;right:70px;top:170px',
+    T('Rabo abanando nem sempre é alegria.', 80) + P_('Rabo alto, rígido e com movimento curto, junto de um corpo tenso, pode ser alerta. <b>Observe o corpo inteiro.</b>', 42)),
+ quadro('creme', 'goldens', '50% 55%', T('Barriga para cima', 92, '#653A47') + P_('Nem sempre é convite para carinho. Muitas vezes, <b>é sinal de que ele se sente seguro</b> ali.', 44, '#3B1E28'), tx=TX, rot=1.5),
+ foto_vidro('husky', '50% 45%', '', 'left:70px;right:70px;bottom:120px;background:rgba(247,240,228,.88)',
+    T('Bocejo e lambida no focinho', 84, '#653A47') + P_('Fora de hora, sem sono e sem comida por perto, <b>costumam indicar desconforto</b> ou ansiedade.', 42, '#3B1E28')),
+ '<section class="s ameixa">%s<p class="fundo-palavra borrado" aria-hidden="true" style="left:-40px;bottom:-40px;opacity:.1">silêncio</p>%s\n  <div class="miolo" style="align-items:center;text-align:center;gap:44px"><p class="etiqueta">o sinal mais discreto</p>\n  <p class="frase" style="font-size:96px">O silêncio <b>também fala</b>.</p>\n  <p class="corpo" style="max-width:860px;color:#F7F0E4">Se esconder, ficar quieto ou deixar de comer pode ser sinal de dor. <b>No gato, principalmente.</b></p></div></section>' % (TXE, C),
+ '<section class="s salvia">%s%s%s\n  <h2 class="bloco titulo" style="top:280px;text-align:left;font-size:76px;color:#3B1E28">Para observar em casa</h2>\n  %s</section>' % (TX, C, SAVE, checklist('O que cada sinal diz',
+    ['Piscada lenta: <b>tranquilidade</b>', 'Barriga para cima: <b>segurança</b>', 'Rabo rígido e corpo tenso: <b>alerta</b>', 'Bocejo e lambida fora de hora: <b>desconforto</b>', 'Esconder-se e parar de comer: <b>pode ser dor</b>'], 420)),
+ fecho_valor('vinho', 'o que fica', 'Quem convive com ele todos os dias percebe primeiro. <b>Uma mudança no jeito dele já é uma informação importante.</b>', 'sinais'),
+]
+
 out = {}
 out['dez-09-jaleco-branco'] = board('dez-09-jaleco-branco', 'Eu tenho síndrome do jaleco branco', jaleco)
 out['dez-01-pos-vacina'] = board('dez-01-pos-vacina', 'Sabe quando você toma a vacina da gripe?', pos)
@@ -347,4 +365,5 @@ out['dez-10-levo-ou-deixo'] = board('dez-10-levo-ou-deixo', 'Levo ele ou deixo e
 out['dez-08-vacinas-do-gato'] = board('dez-08-vacinas-do-gato', 'V3, V4 ou V5: qual o seu gato precisa?', vacinas)
 out['dez-11-fogos'] = board('dez-11-fogos', 'Carinho na hora dos fogos', fogos)
 out['dez-05-rotulo-da-racao'] = board('dez-05-rotulo-da-racao', 'Doutora, eu dou uma ração boa', rotulo)
+out['dez-12-o-que-ele-tenta-dizer'] = board('dez-12-o-que-ele-tenta-dizer', 'O que ele tenta te dizer', diz)
 for k, v in out.items(): print(k, v)
